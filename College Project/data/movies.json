@@ -1,0 +1,4009 @@
+[
+  {
+    "id": 155,
+    "title": "The Dark Knight",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "overview": "Batman raises the stakes in his war on crime. With the help of Lt. Jim Gordon and District Attorney Harvey Dent, Batman sets out to dismantle the remaining criminal organizations that plague the streets. The partnership proves to be effective, but they soon find themselves prey to a reign of chaos unleashed by a rising criminal mastermind known to the terrified citizens of Gotham as the Joker.",
+    "keywords": [
+      "superhero",
+      "dc comics",
+      "vigilante",
+      "chaos",
+      "corruption",
+      "crime fighter"
+    ],
+    "cast": [
+      "Christian Bale",
+      "Heath Ledger",
+      "Aaron Eckhart",
+      "Michael Caine",
+      "Gary Oldman"
+    ],
+    "director": "Christopher Nolan",
+    "poster_path": "/qJ2tW6WMUDux911BxIZ0sCZe90Y.jpg"
+  },
+  {
+    "id": 27205,
+    "title": "Inception",
+    "genres": [
+      "Action",
+      "Science Fiction",
+      "Adventure"
+    ],
+    "overview": "Cobb, a skilled thief who commits corporate espionage by infiltrating the subconscious of his targets is offered a chance to regain his old life as payment for a task considered to be impossible: inception, the implantation of another person's idea into a target's subconscious.",
+    "keywords": [
+      "dream",
+      "subconscious",
+      "heist",
+      "mind",
+      "reality",
+      "architecture"
+    ],
+    "cast": [
+      "Leonardo DiCaprio",
+      "Joseph Gordon-Levitt",
+      "Elliot Page",
+      "Tom Hardy",
+      "Ken Watanabe"
+    ],
+    "director": "Christopher Nolan",
+    "poster_path": "/oYuLEt3zVCKq57qu2F8dT7NIa6f.jpg"
+  },
+  {
+    "id": 157336,
+    "title": "Interstellar",
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Science Fiction"
+    ],
+    "overview": "The adventures of a group of explorers who make use of a newly discovered wormhole to surpass the limitations on human space travel and conquer the vast distances involved in an interstellar voyage.",
+    "keywords": [
+      "space",
+      "wormhole",
+      "time travel",
+      "future",
+      "nasa",
+      "black hole",
+      "father daughter"
+    ],
+    "cast": [
+      "Matthew McConaughey",
+      "Anne Hathaway",
+      "Jessica Chastain",
+      "Michael Caine",
+      "Matt Damon"
+    ],
+    "director": "Christopher Nolan",
+    "poster_path": "/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg"
+  },
+  {
+    "id": 278,
+    "title": "The Shawshank Redemption",
+    "genres": [
+      "Drama",
+      "Crime"
+    ],
+    "overview": "Framed in the 1940s for the double murder of his wife and her lover, upstanding banker Andy Dufresne begins a new life at the Shawshank prison, where he puts his accounting skills to work for an amoral warden. During his long stretch in prison, Dufresne comes to be admired by the other inmates for his integrity and unquenchable sense of hope.",
+    "keywords": [
+      "prison",
+      "hope",
+      "freedom",
+      "friendship",
+      "wrongful imprisonment",
+      "escape"
+    ],
+    "cast": [
+      "Tim Robbins",
+      "Morgan Freeman",
+      "Bob Gunton",
+      "William Sadler",
+      "Clancy Brown"
+    ],
+    "director": "Frank Darabont",
+    "poster_path": "/q6y0Go1tsGEsmtFryDOJo3dEmqu.jpg"
+  },
+  {
+    "id": 238,
+    "title": "The Godfather",
+    "genres": [
+      "Drama",
+      "Crime"
+    ],
+    "overview": "Spanning the years 1945 to 1955, a chronicle of the fictional Italian-American Corleone crime family. When organized crime family patriarch Vito Corleone barely survives an attempt on his life, his youngest son Michael steps in to take care of the would-be killers, launching a campaign of bloody revenge.",
+    "keywords": [
+      "mafia",
+      "crime family",
+      "godfather",
+      "italian american",
+      "power",
+      "corruption"
+    ],
+    "cast": [
+      "Marlon Brando",
+      "Al Pacino",
+      "James Caan",
+      "Robert Duvall",
+      "Diane Keaton"
+    ],
+    "director": "Francis Ford Coppola",
+    "poster_path": "/3bhkrj58Vtu7enYsRolD1fZdja1.jpg"
+  },
+  {
+    "id": 680,
+    "title": "Pulp Fiction",
+    "genres": [
+      "Thriller",
+      "Crime"
+    ],
+    "overview": "A burger-loving hit man, his philosophical partner, a drug-addled gangster's moll and a washed-up boxer converge in this sprawling, comedic crime caper. Their adventures unfurl in three stories that ingeniously trip back and forth in time.",
+    "keywords": [
+      "hitman",
+      "gangster",
+      "nonlinear",
+      "dark comedy",
+      "violence",
+      "crime"
+    ],
+    "cast": [
+      "John Travolta",
+      "Uma Thurman",
+      "Samuel L. Jackson",
+      "Bruce Willis",
+      "Tim Roth"
+    ],
+    "director": "Quentin Tarantino",
+    "poster_path": "/d5iIlFn5s0ImszYzBPb8JPIfbXD.jpg"
+  },
+  {
+    "id": 550,
+    "title": "Fight Club",
+    "genres": [
+      "Drama",
+      "Thriller"
+    ],
+    "overview": "A ticking-Loss, directionless white-collar worker forms an underground club with a devil-may-care soapmaker. Their partnership forms the basis for an ideological crusade against consumerism and everything that is wrong with the modern world.",
+    "keywords": [
+      "insomnia",
+      "alter ego",
+      "anti-consumerism",
+      "underground",
+      "anarchy",
+      "twist ending"
+    ],
+    "cast": [
+      "Brad Pitt",
+      "Edward Norton",
+      "Helena Bonham Carter",
+      "Meat Loaf",
+      "Jared Leto"
+    ],
+    "director": "David Fincher",
+    "poster_path": "/pB8BM7pdSp6B6Ih7QZ4DrQ3PmJK.jpg"
+  },
+  {
+    "id": 13,
+    "title": "Forrest Gump",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "overview": "A man with a low IQ has accomplished great things in his life and been present during significant historic events—in each case, far exceeding what anyone imagined he could do. But despite all his accomplishments, his one true love eludes him.",
+    "keywords": [
+      "vietnam war",
+      "running",
+      "love story",
+      "history",
+      "innocence",
+      "american dream"
+    ],
+    "cast": [
+      "Tom Hanks",
+      "Robin Wright",
+      "Gary Sinise",
+      "Sally Field",
+      "Mykelti Williamson"
+    ],
+    "director": "Robert Zemeckis",
+    "poster_path": "/arw2vcBveWOVZr6pxd9XTd1TdQa.jpg"
+  },
+  {
+    "id": 603,
+    "title": "The Matrix",
+    "genres": [
+      "Action",
+      "Science Fiction"
+    ],
+    "overview": "Set in the 22nd century, The Matrix tells the story of a computer hacker who joins a group of underground insurgents fighting the vast and powerful computers who now rule the earth.",
+    "keywords": [
+      "simulation",
+      "artificial intelligence",
+      "chosen one",
+      "martial arts",
+      "virtual reality",
+      "dystopia"
+    ],
+    "cast": [
+      "Keanu Reeves",
+      "Laurence Fishburne",
+      "Carrie-Anne Moss",
+      "Hugo Weaving",
+      "Joe Pantoliano"
+    ],
+    "director": "Lana Wachowski",
+    "poster_path": "/f89U3ADr1oiB1s9GkdPOEpXUk5H.jpg"
+  },
+  {
+    "id": 120,
+    "title": "The Lord of the Rings: The Fellowship of the Ring",
+    "genres": [
+      "Adventure",
+      "Fantasy",
+      "Action"
+    ],
+    "overview": "Young hobbit Frodo Baggins, after inheriting a mysterious ring from his uncle Bilbo, must leave his home in order to keep it from falling into the hands of its evil creator. Along the way, a fellowship is formed to protect the ringbearer and make sure that the ring arrives at its final destination: Mt. Doom.",
+    "keywords": [
+      "ring",
+      "quest",
+      "middle earth",
+      "elf",
+      "wizard",
+      "hobbit",
+      "fantasy"
+    ],
+    "cast": [
+      "Elijah Wood",
+      "Ian McKellen",
+      "Viggo Mortensen",
+      "Orlando Bloom",
+      "Sean Astin"
+    ],
+    "director": "Peter Jackson",
+    "poster_path": "/6oom5QYQ2yQTMJIbnvbkBL9cHo6.jpg"
+  },
+  {
+    "id": 122,
+    "title": "The Lord of the Rings: The Return of the King",
+    "genres": [
+      "Adventure",
+      "Fantasy",
+      "Action"
+    ],
+    "overview": "Aragorn is revealed as the heir to the ancient kings as he, Gandalf and the other members of the broken fellowship struggle to save Gondor from Sauron's forces. Meanwhile, Frodo and Sam take the ring closer to the heart of Mordor, the dark lord's realm.",
+    "keywords": [
+      "ring",
+      "battle",
+      "middle earth",
+      "epic",
+      "king",
+      "hobbit",
+      "fantasy"
+    ],
+    "cast": [
+      "Elijah Wood",
+      "Ian McKellen",
+      "Viggo Mortensen",
+      "Orlando Bloom",
+      "Sean Astin"
+    ],
+    "director": "Peter Jackson",
+    "poster_path": "/rCzpDGLbOoPwLjy7CStsDjg0HbV.jpg"
+  },
+  {
+    "id": 19995,
+    "title": "Avatar",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy",
+      "Science Fiction"
+    ],
+    "overview": "In the 22nd century, a paraplegic Marine is dispatched to the moon Pandora on a unique mission, but becomes torn between following orders and protecting an alien civilization.",
+    "keywords": [
+      "alien planet",
+      "indigenous people",
+      "marine",
+      "environment",
+      "paraplegic",
+      "nature"
+    ],
+    "cast": [
+      "Sam Worthington",
+      "Zoe Saldana",
+      "Sigourney Weaver",
+      "Stephen Lang",
+      "Michelle Rodriguez"
+    ],
+    "director": "James Cameron",
+    "poster_path": "/kyeqWdyUXW608qlYkRqosgbbJyK.jpg"
+  },
+  {
+    "id": 597,
+    "title": "Titanic",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "overview": "101-year-old Rose DeWitt Bukater tells the story of her life aboard the Titanic, 84 years later. A young artist named Jack Dawson wins a ticket aboard the ship in a poker game, and falls in love with Rose.",
+    "keywords": [
+      "ship",
+      "love story",
+      "iceberg",
+      "sinking",
+      "ocean",
+      "class difference",
+      "tragedy"
+    ],
+    "cast": [
+      "Leonardo DiCaprio",
+      "Kate Winslet",
+      "Billy Zane",
+      "Kathy Bates",
+      "Bill Paxton"
+    ],
+    "director": "James Cameron",
+    "poster_path": "/9xjZS2rlVxm8SFx8kPC3aIGCOYQ.jpg"
+  },
+  {
+    "id": 299536,
+    "title": "Avengers: Infinity War",
+    "genres": [
+      "Adventure",
+      "Action",
+      "Science Fiction"
+    ],
+    "overview": "As the Avengers and their allies have continued to protect the world from threats too large for any one hero to handle, a new danger has emerged from the cosmic shadows: Thanos.",
+    "keywords": [
+      "superhero",
+      "marvel",
+      "infinity stones",
+      "villain",
+      "team",
+      "sacrifice"
+    ],
+    "cast": [
+      "Robert Downey Jr.",
+      "Chris Hemsworth",
+      "Chris Evans",
+      "Josh Brolin",
+      "Scarlett Johansson"
+    ],
+    "director": "Anthony Russo",
+    "poster_path": "/7WsyChQLEftFiDhRhUg16ELNsMT.jpg"
+  },
+  {
+    "id": 299534,
+    "title": "Avengers: Endgame",
+    "genres": [
+      "Adventure",
+      "Science Fiction",
+      "Action"
+    ],
+    "overview": "After the devastating events of Avengers: Infinity War, the universe is in ruins due to the efforts of the Mad Titan, Thanos. With the help of remaining allies, the Avengers must assemble once more in order to undo Thanos's actions and undo the chaos to the universe.",
+    "keywords": [
+      "superhero",
+      "marvel",
+      "time travel",
+      "sacrifice",
+      "team",
+      "finale"
+    ],
+    "cast": [
+      "Robert Downey Jr.",
+      "Chris Evans",
+      "Chris Hemsworth",
+      "Scarlett Johansson",
+      "Mark Ruffalo"
+    ],
+    "director": "Anthony Russo",
+    "poster_path": "/or06FN3Dka5tukK1e9sl16pB3iy.jpg"
+  },
+  {
+    "id": 24428,
+    "title": "The Avengers",
+    "genres": [
+      "Science Fiction",
+      "Action",
+      "Adventure"
+    ],
+    "overview": "When an unexpected enemy emerges and threatens global safety and security, Nick Fury, director of the international peacekeeping agency known as S.H.I.E.L.D., finds himself in need of a team to pull the world back from the brink of disaster.",
+    "keywords": [
+      "superhero",
+      "marvel",
+      "alien invasion",
+      "team",
+      "shield",
+      "new york"
+    ],
+    "cast": [
+      "Robert Downey Jr.",
+      "Chris Evans",
+      "Chris Hemsworth",
+      "Scarlett Johansson",
+      "Mark Ruffalo"
+    ],
+    "director": "Joss Whedon",
+    "poster_path": "/RYMX2wcKCBAr24UyPD7xwmjaTn.jpg"
+  },
+  {
+    "id": 1726,
+    "title": "Iron Man",
+    "genres": [
+      "Action",
+      "Science Fiction",
+      "Adventure"
+    ],
+    "overview": "After being held captive in an Afghan cave, billionaire engineer Tony Stark creates a unique weaponized suit of armor to fight evil.",
+    "keywords": [
+      "superhero",
+      "marvel",
+      "armor",
+      "billionaire",
+      "technology",
+      "weapons"
+    ],
+    "cast": [
+      "Robert Downey Jr.",
+      "Gwyneth Paltrow",
+      "Jeff Bridges",
+      "Terrence Howard",
+      "Shaun Toub"
+    ],
+    "director": "Jon Favreau",
+    "poster_path": "/78lPtwv72eTNqFW9COBYI0dWDJa.jpg"
+  },
+  {
+    "id": 1771,
+    "title": "Captain America: The First Avenger",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "overview": "During World War II, Steve Rogers is a sickly man from Brooklyn who is transformed into super-soldier Captain America to aid in the war effort.",
+    "keywords": [
+      "superhero",
+      "marvel",
+      "world war ii",
+      "super soldier",
+      "shield",
+      "patriot"
+    ],
+    "cast": [
+      "Chris Evans",
+      "Hugo Weaving",
+      "Tommy Lee Jones",
+      "Hayley Atwell",
+      "Sebastian Stan"
+    ],
+    "director": "Joe Johnston",
+    "poster_path": "/vSNxAJTlD0r02V7dOPYARa6Rg2.jpg"
+  },
+  {
+    "id": 118340,
+    "title": "Guardians of the Galaxy",
+    "genres": [
+      "Action",
+      "Science Fiction",
+      "Adventure"
+    ],
+    "overview": "Light years from Earth, 26 years after being abducted, Peter Quill finds himself the prime target of a manhunt after discovering an orb wanted by Ronan the Accuser.",
+    "keywords": [
+      "superhero",
+      "marvel",
+      "space",
+      "team",
+      "outlaw",
+      "alien",
+      "comedy"
+    ],
+    "cast": [
+      "Chris Pratt",
+      "Zoe Saldana",
+      "Dave Bautista",
+      "Vin Diesel",
+      "Bradley Cooper"
+    ],
+    "director": "James Gunn",
+    "poster_path": "/r7vmZjiyZw9rpJMQJp0Rv9O3LIz.jpg"
+  },
+  {
+    "id": 862,
+    "title": "Toy Story",
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Family"
+    ],
+    "overview": "Led by Woody, Andy's toys live happily in his room until Andy's birthday brings Buzz Lightyear onto the scene. Afraid of losing his place in Andy's heart, Woody plots against Buzz. But when circumstances separate Buzz and Woody from their owner, the duo eventually learns to put aside their differences.",
+    "keywords": [
+      "toys",
+      "friendship",
+      "jealousy",
+      "adventure",
+      "pixar",
+      "animated"
+    ],
+    "cast": [
+      "Tom Hanks",
+      "Tim Allen",
+      "Don Rickles",
+      "Jim Varney",
+      "Wallace Shawn"
+    ],
+    "director": "John Lasseter",
+    "poster_path": "/uXDfjJbdP4ijW5hWSBrPrlKpxab.jpg"
+  },
+  {
+    "id": 12,
+    "title": "Finding Nemo",
+    "genres": [
+      "Animation",
+      "Family"
+    ],
+    "overview": "Nemo, an adventurous young clownfish, is unexpectedly taken from his Great Barrier Reef home to a dentist's office aquarium. It's up to his worrisome father Marlin and a friendly but forgetful fish named Dory to bring Nemo home.",
+    "keywords": [
+      "ocean",
+      "fish",
+      "father son",
+      "adventure",
+      "underwater",
+      "pixar"
+    ],
+    "cast": [
+      "Albert Brooks",
+      "Ellen DeGeneres",
+      "Alexander Gould",
+      "Willem Dafoe",
+      "Geoffrey Rush"
+    ],
+    "director": "Andrew Stanton",
+    "poster_path": "/eHuGQ10FUzJ1cGc5KhBHuLJ1H3.jpg"
+  },
+  {
+    "id": 14160,
+    "title": "Up",
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Family",
+      "Adventure"
+    ],
+    "overview": "Carl Fredricksen spent his entire life dreaming of exploring the globe and experiencing life to its fullest. But at age 78, life seems to have passed him by, until a twist of fate (and a persistent 8-year old Wilderness Explorer named Russell) gives him a new lease on life.",
+    "keywords": [
+      "adventure",
+      "old man",
+      "balloon",
+      "flying",
+      "south america",
+      "pixar"
+    ],
+    "cast": [
+      "Edward Asner",
+      "Jordan Nagai",
+      "John Ratzenberger",
+      "Christopher Plummer",
+      "Bob Peterson"
+    ],
+    "director": "Pete Docter",
+    "poster_path": "/vpbaStTMt8OJsJqIbXAEfUHS2Gk.jpg"
+  },
+  {
+    "id": 150540,
+    "title": "Inside Out",
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Family",
+      "Drama"
+    ],
+    "overview": "Growing up can be a bumpy road, and it's no exception for Riley, who is uprooted from her Midwest life when her father starts a new job in San Francisco. Her emotions — Joy, Fear, Anger, Disgust and Sadness — conflict on how best to navigate a new city, house and school.",
+    "keywords": [
+      "emotions",
+      "mind",
+      "growing up",
+      "memory",
+      "family",
+      "pixar"
+    ],
+    "cast": [
+      "Amy Poehler",
+      "Phyllis Smith",
+      "Bill Hader",
+      "Lewis Black",
+      "Mindy Kaling"
+    ],
+    "director": "Pete Docter",
+    "poster_path": "/2H1TmgdfNtsKlU9jKdeNyYL5y8T.jpg"
+  },
+  {
+    "id": 76341,
+    "title": "Mad Max: Fury Road",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "overview": "An apocalyptic story set in the furthest reaches of our planet, in a stark desert landscape where humanity is broken, and most everyone is crazed fighting for the necessities of life.",
+    "keywords": [
+      "post-apocalyptic",
+      "desert",
+      "car chase",
+      "survival",
+      "dystopia",
+      "wasteland"
+    ],
+    "cast": [
+      "Tom Hardy",
+      "Charlize Theron",
+      "Nicholas Hoult",
+      "Hugh Keays-Byrne",
+      "Zoe Kravitz"
+    ],
+    "director": "George Miller",
+    "poster_path": "/8tZYtuWezp8JbcsvHYO0O46tFBO.jpg"
+  },
+  {
+    "id": 245891,
+    "title": "John Wick",
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "overview": "Ex-hitman John Wick comes out of retirement to track down the gangsters that took everything from him.",
+    "keywords": [
+      "hitman",
+      "revenge",
+      "assassin",
+      "gun",
+      "dog",
+      "underground"
+    ],
+    "cast": [
+      "Keanu Reeves",
+      "Michael Nyqvist",
+      "Alfie Allen",
+      "Willem Dafoe",
+      "Adrianne Palicki"
+    ],
+    "director": "Chad Stahelski",
+    "poster_path": "/fZPSd91yGE9fCcCe6OoQr6E3Bev.jpg"
+  },
+  {
+    "id": 98,
+    "title": "Gladiator",
+    "genres": [
+      "Action",
+      "Drama",
+      "Adventure"
+    ],
+    "overview": "In the year 180, the death of emperor Marcus Aurelius throws the Roman Empire into chaos. Maximus is one of the Roman army's most capable and trusted generals and a key advisor to the emperor. But when the emperor's ambitious son, Commodus, takes power, Maximus is reduced to slavery.",
+    "keywords": [
+      "roman empire",
+      "gladiator",
+      "revenge",
+      "slavery",
+      "arena",
+      "ancient rome"
+    ],
+    "cast": [
+      "Russell Crowe",
+      "Joaquin Phoenix",
+      "Connie Nielsen",
+      "Oliver Reed",
+      "Richard Harris"
+    ],
+    "director": "Ridley Scott",
+    "poster_path": "/ty8TGRuvJLPUmAR1H1nRIsgCLYn.jpg"
+  },
+  {
+    "id": 807,
+    "title": "Se7en",
+    "genres": [
+      "Crime",
+      "Mystery",
+      "Thriller"
+    ],
+    "overview": "Two homicide detectives are on a desperate hunt for a serial killer whose crimes are based on the seven deadly sins in this dark and haunting film that takes viewers from the tortured remains of one victim to the next.",
+    "keywords": [
+      "serial killer",
+      "seven deadly sins",
+      "detective",
+      "dark",
+      "psychology",
+      "murder"
+    ],
+    "cast": [
+      "Brad Pitt",
+      "Morgan Freeman",
+      "Gwyneth Paltrow",
+      "Kevin Spacey",
+      "R. Lee Ermey"
+    ],
+    "director": "David Fincher",
+    "poster_path": "/6yoghtyTpznpBik8EngEmJskVUO.jpg"
+  },
+  {
+    "id": 210577,
+    "title": "Gone Girl",
+    "genres": [
+      "Mystery",
+      "Thriller",
+      "Drama"
+    ],
+    "overview": "With his wife's disappearance having become the focus of an intense media circus, a man sees the spotlight turned on him when it's suspected that he may not be innocent.",
+    "keywords": [
+      "missing person",
+      "marriage",
+      "media",
+      "manipulation",
+      "suspense",
+      "twist"
+    ],
+    "cast": [
+      "Ben Affleck",
+      "Rosamund Pike",
+      "Neil Patrick Harris",
+      "Tyler Perry",
+      "Carrie Coon"
+    ],
+    "director": "David Fincher",
+    "poster_path": "/qymaJR76GjcOH8sYm9LbxPn7GFx.jpg"
+  },
+  {
+    "id": 68718,
+    "title": "Django Unchained",
+    "genres": [
+      "Drama",
+      "Western"
+    ],
+    "overview": "With the help of a German bounty hunter, a freed slave sets out to rescue his wife from a brutal Mississippi plantation owner.",
+    "keywords": [
+      "slavery",
+      "bounty hunter",
+      "western",
+      "revenge",
+      "plantation",
+      "south"
+    ],
+    "cast": [
+      "Jamie Foxx",
+      "Christoph Waltz",
+      "Leonardo DiCaprio",
+      "Kerry Washington",
+      "Samuel L. Jackson"
+    ],
+    "director": "Quentin Tarantino",
+    "poster_path": "/7oWY8VDWW7thTzWh3OKYRkWUlD5.jpg"
+  },
+  {
+    "id": 16869,
+    "title": "Inglourious Basterds",
+    "genres": [
+      "Drama",
+      "Thriller",
+      "War"
+    ],
+    "overview": "In Nazi-occupied France during World War II, a plan to assassinate Nazi leaders by a group of Jewish U.S. soldiers coincides with a theatre owner's vengeful plans for the same.",
+    "keywords": [
+      "world war ii",
+      "nazi",
+      "revenge",
+      "france",
+      "jewish",
+      "undercover"
+    ],
+    "cast": [
+      "Brad Pitt",
+      "Christoph Waltz",
+      "Melanie Laurent",
+      "Eli Roth",
+      "Michael Fassbender"
+    ],
+    "director": "Quentin Tarantino",
+    "poster_path": "/7sfbEnaARXDDhKm0CZ7D7uc2sbo.jpg"
+  },
+  {
+    "id": 274,
+    "title": "The Silence of the Lambs",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller",
+      "Horror"
+    ],
+    "overview": "Clarice Starling is a top student at the FBI's training academy. Jack Crawford wants Clarice to interview Dr. Hannibal Lecter, a brilliant psychiatrist who is also a violent psychopath, serving life behind bars for various acts of murder and cannibalism.",
+    "keywords": [
+      "serial killer",
+      "fbi",
+      "psychopath",
+      "cannibal",
+      "investigation",
+      "prison"
+    ],
+    "cast": [
+      "Jodie Foster",
+      "Anthony Hopkins",
+      "Scott Glenn",
+      "Ted Levine",
+      "Anthony Heald"
+    ],
+    "director": "Jonathan Demme",
+    "poster_path": "/rplLJ2hPcOQmkFhTqUte0MkEb9a.jpg"
+  },
+  {
+    "id": 578,
+    "title": "Jaws",
+    "genres": [
+      "Horror",
+      "Thriller",
+      "Adventure"
+    ],
+    "overview": "When an insatiable great white shark terrorizes the townspeople of Amity Island, the police chief, an oceanographer and a grizzled shark hunter seek to destroy the beast before it strikes again.",
+    "keywords": [
+      "shark",
+      "ocean",
+      "beach",
+      "summer",
+      "hunt",
+      "island"
+    ],
+    "cast": [
+      "Roy Scheider",
+      "Robert Shaw",
+      "Richard Dreyfuss",
+      "Lorraine Gary",
+      "Murray Hamilton"
+    ],
+    "director": "Steven Spielberg",
+    "poster_path": "/lxM6kqilAdpdhqUl2biYp5frUxE.jpg"
+  },
+  {
+    "id": 329,
+    "title": "Jurassic Park",
+    "genres": [
+      "Adventure",
+      "Science Fiction"
+    ],
+    "overview": "A wealthy entrepreneur secretly creates a theme park featuring living dinosaurs drawn from prehistoric DNA. Before opening day, he invites a team of experts and his two eager grandchildren to experience the park and help calm anxious investors.",
+    "keywords": [
+      "dinosaur",
+      "island",
+      "theme park",
+      "genetics",
+      "survival",
+      "science"
+    ],
+    "cast": [
+      "Sam Neill",
+      "Laura Dern",
+      "Jeff Goldblum",
+      "Richard Attenborough",
+      "Samuel L. Jackson"
+    ],
+    "director": "Steven Spielberg",
+    "poster_path": "/oU7Oez2kQdGDov2sHiN0bMwj5X4.jpg"
+  },
+  {
+    "id": 424,
+    "title": "Schindler's List",
+    "genres": [
+      "Drama",
+      "History",
+      "War"
+    ],
+    "overview": "The true story of how businessman Oskar Schindler saved over a thousand Jewish lives from the Nazis while they worked as slaves in his factory during World War II.",
+    "keywords": [
+      "holocaust",
+      "world war ii",
+      "jewish",
+      "factory",
+      "nazis",
+      "salvation"
+    ],
+    "cast": [
+      "Liam Neeson",
+      "Ben Kingsley",
+      "Ralph Fiennes",
+      "Caroline Goodall",
+      "Embeth Davidtz"
+    ],
+    "director": "Steven Spielberg",
+    "poster_path": "/sF1U4EUQS8YHUYjNl3N72wIbt3.jpg"
+  },
+  {
+    "id": 11,
+    "title": "Star Wars",
+    "genres": [
+      "Adventure",
+      "Action",
+      "Science Fiction"
+    ],
+    "overview": "Princess Leia is captured and held hostage by the evil Imperial forces in their effort to take over the galactic Empire. Venturesome Luke Skywalker and dashing captain Han Solo team together with the loveable robot duo R2-D2 and C-3PO to rescue the beautiful princess and restore peace and justice in the Empire.",
+    "keywords": [
+      "space",
+      "jedi",
+      "force",
+      "empire",
+      "rebellion",
+      "lightsaber"
+    ],
+    "cast": [
+      "Mark Hamill",
+      "Harrison Ford",
+      "Carrie Fisher",
+      "Alec Guinness",
+      "Peter Cushing"
+    ],
+    "director": "George Lucas",
+    "poster_path": "/6FfCtAuVAW8XJjZ7eWeLibRLWTw.jpg"
+  },
+  {
+    "id": 1891,
+    "title": "The Empire Strikes Back",
+    "genres": [
+      "Adventure",
+      "Action",
+      "Science Fiction"
+    ],
+    "overview": "The epic saga continues as Luke Skywalker, in hopes of defeating the evil Galactic Empire, learns the ways of the Jedi from aging master Yoda. But Darth Vader is more combative than ever.",
+    "keywords": [
+      "space",
+      "jedi",
+      "force",
+      "training",
+      "dark side",
+      "lightsaber"
+    ],
+    "cast": [
+      "Mark Hamill",
+      "Harrison Ford",
+      "Carrie Fisher",
+      "Billy Dee Williams",
+      "Anthony Daniels"
+    ],
+    "director": "Irvin Kershner",
+    "poster_path": "/nNAeTmF4CtdSgMDplXTB1Lm1fkP.jpg"
+  },
+  {
+    "id": 569094,
+    "title": "Spider-Man: Across the Spider-Verse",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "overview": "After reuniting with Gwen Stacy, Brooklyn's full-time, friendly neighborhood Spider-Man is catapulted across the Multiverse, where he encounters the Spider Society, a team of Spider-People charged with protecting the Multiverse's very existence.",
+    "keywords": [
+      "superhero",
+      "multiverse",
+      "animated",
+      "spider-man",
+      "marvel",
+      "dimension"
+    ],
+    "cast": [
+      "Shameik Moore",
+      "Hailee Steinfeld",
+      "Oscar Isaac",
+      "Jake Johnson",
+      "Issa Rae"
+    ],
+    "director": "Joaquim Dos Santos",
+    "poster_path": "/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg"
+  },
+  {
+    "id": 346698,
+    "title": "Barbie",
+    "genres": [
+      "Comedy",
+      "Adventure",
+      "Fantasy"
+    ],
+    "overview": "Barbie and Ken are having the time of their lives in the colorful and seemingly perfect world of Barbie Land. However, when they get a chance to go to the real world, they soon discover the joys and perils of living among humans.",
+    "keywords": [
+      "doll",
+      "feminism",
+      "real world",
+      "adventure",
+      "identity",
+      "comedy"
+    ],
+    "cast": [
+      "Margot Robbie",
+      "Ryan Gosling",
+      "America Ferrera",
+      "Will Ferrell",
+      "Kate McKinnon"
+    ],
+    "director": "Greta Gerwig",
+    "poster_path": "/iuFNMS8U5cb6xfzi51Dbkovj7vM.jpg"
+  },
+  {
+    "id": 872585,
+    "title": "Oppenheimer",
+    "genres": [
+      "Drama",
+      "History"
+    ],
+    "overview": "The story of J. Robert Oppenheimer's role in the development of the atomic bomb during World War II.",
+    "keywords": [
+      "nuclear",
+      "atomic bomb",
+      "world war ii",
+      "physicist",
+      "manhattan project",
+      "science"
+    ],
+    "cast": [
+      "Cillian Murphy",
+      "Emily Blunt",
+      "Matt Damon",
+      "Robert Downey Jr.",
+      "Florence Pugh"
+    ],
+    "director": "Christopher Nolan",
+    "poster_path": "/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg"
+  },
+  {
+    "id": 496243,
+    "title": "Parasite",
+    "genres": [
+      "Comedy",
+      "Thriller",
+      "Drama"
+    ],
+    "overview": "All unemployed, Ki-taek's family takes a peculiar interest in the wealthy and glamorous Parks for their livelihood until they get entangled in an unexpected incident.",
+    "keywords": [
+      "class divide",
+      "poverty",
+      "wealth",
+      "deception",
+      "family",
+      "social commentary"
+    ],
+    "cast": [
+      "Song Kang-ho",
+      "Lee Sun-kyun",
+      "Cho Yeo-jeong",
+      "Choi Woo-shik",
+      "Park So-dam"
+    ],
+    "director": "Bong Joon-ho",
+    "poster_path": "/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg"
+  },
+  {
+    "id": 293660,
+    "title": "Deadpool",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "overview": "The origin story of former combatant turned mercenary Wade Wilson, who after being subjected to a rogue experiment that leaves him with accelerated healing powers, adopts the alter ego Deadpool.",
+    "keywords": [
+      "superhero",
+      "marvel",
+      "anti-hero",
+      "mercenary",
+      "comedy",
+      "fourth wall"
+    ],
+    "cast": [
+      "Ryan Reynolds",
+      "Morena Baccarin",
+      "T.J. Miller",
+      "Ed Skrein",
+      "Brianna Hildebrand"
+    ],
+    "director": "Tim Miller",
+    "poster_path": "/fSRb7vyIP8rQpL0I47P3qUsEKX3.jpg"
+  },
+  {
+    "id": 299537,
+    "title": "Captain Marvel",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "overview": "The story follows Carol Danvers as she becomes one of the universe's most powerful heroes when Earth is caught in the middle of a galactic war between two alien races.",
+    "keywords": [
+      "superhero",
+      "marvel",
+      "alien",
+      "space",
+      "air force",
+      "memory"
+    ],
+    "cast": [
+      "Brie Larson",
+      "Samuel L. Jackson",
+      "Ben Mendelsohn",
+      "Jude Law",
+      "Annette Bening"
+    ],
+    "director": "Anna Boden",
+    "poster_path": "/AtsgWhDnHTq68L0jFsAbIiiNhPm.jpg"
+  },
+  {
+    "id": 284053,
+    "title": "Thor: Ragnarok",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Science Fiction"
+    ],
+    "overview": "Thor is imprisoned on the other side of the universe and finds himself in a race against time to get back to Asgard to stop Ragnarok, the destruction of his homeworld and the end of Asgardian civilization.",
+    "keywords": [
+      "superhero",
+      "marvel",
+      "asgard",
+      "gladiator",
+      "comedy",
+      "space"
+    ],
+    "cast": [
+      "Chris Hemsworth",
+      "Tom Hiddleston",
+      "Cate Blanchett",
+      "Mark Ruffalo",
+      "Tessa Thompson"
+    ],
+    "director": "Taika Waititi",
+    "poster_path": "/rzRwTcFvttcN1ZpX2xv4j3tSdJu.jpg"
+  },
+  {
+    "id": 315162,
+    "title": "Puss in Boots: The Last Wish",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Family",
+      "Fantasy"
+    ],
+    "overview": "Puss in Boots discovers that his passion for adventure has taken its toll: He has burned through eight of his nine lives, leaving him with only one life left.",
+    "keywords": [
+      "animated",
+      "cat",
+      "fairy tale",
+      "adventure",
+      "mortality",
+      "wish"
+    ],
+    "cast": [
+      "Antonio Banderas",
+      "Salma Hayek",
+      "Harvey Guillen",
+      "Florence Pugh",
+      "John Mulaney"
+    ],
+    "director": "Joel Crawford",
+    "poster_path": "/kuf6dutpsT0vSVehic3EZIqkOBt.jpg"
+  },
+  {
+    "id": 508947,
+    "title": "Turning Red",
+    "genres": [
+      "Animation",
+      "Family",
+      "Comedy",
+      "Fantasy"
+    ],
+    "overview": "Thirteen-year-old Mei is experiencing the awkwardness of being a teenager with a twist – when she gets too excited, she transforms into a giant red panda.",
+    "keywords": [
+      "pixar",
+      "animated",
+      "teenager",
+      "red panda",
+      "transformation",
+      "family"
+    ],
+    "cast": [
+      "Rosalie Chiang",
+      "Sandra Oh",
+      "Ava Morse",
+      "Hyein Park",
+      "Maitreyi Ramakrishnan"
+    ],
+    "director": "Domee Shi",
+    "poster_path": "/qsdjk9oAKSQMWs0Vt5Pyfh6O4GZ.jpg"
+  },
+  {
+    "id": 361743,
+    "title": "Top Gun: Maverick",
+    "genres": [
+      "Action",
+      "Drama"
+    ],
+    "overview": "After more than thirty years of service as one of the Navy's top aviators, Pete Mitchell is where he belongs, pushing the envelope as a courageous test pilot and dodging the advancement in rank that would ground him.",
+    "keywords": [
+      "pilot",
+      "navy",
+      "fighter jet",
+      "sequel",
+      "training",
+      "military"
+    ],
+    "cast": [
+      "Tom Cruise",
+      "Miles Teller",
+      "Jennifer Connelly",
+      "Jon Hamm",
+      "Glen Powell"
+    ],
+    "director": "Joseph Kosinski",
+    "poster_path": "/62HCnUTziyWQb2QEnO3geK2B0dC.jpg"
+  },
+  {
+    "id": 335984,
+    "title": "Blade Runner 2049",
+    "genres": [
+      "Science Fiction",
+      "Drama"
+    ],
+    "overview": "Thirty years after the events of the first film, a new blade runner, LAPD Officer K, unearths a long-buried secret that has the potential to plunge what's left of society into chaos.",
+    "keywords": [
+      "replicant",
+      "dystopia",
+      "artificial intelligence",
+      "mystery",
+      "future",
+      "neo-noir"
+    ],
+    "cast": [
+      "Ryan Gosling",
+      "Harrison Ford",
+      "Ana de Armas",
+      "Jared Leto",
+      "Robin Wright"
+    ],
+    "director": "Denis Villeneuve",
+    "poster_path": "/gajva2L0rPYkEWjzgFlBXCAVBE5.jpg"
+  },
+  {
+    "id": 329865,
+    "title": "Arrival",
+    "genres": [
+      "Drama",
+      "Science Fiction",
+      "Mystery"
+    ],
+    "overview": "Taking place after alien crafts land around the world, an expert linguist is recruited by the military to determine whether they come in peace or are a threat.",
+    "keywords": [
+      "alien",
+      "language",
+      "communication",
+      "time",
+      "linguistics",
+      "first contact"
+    ],
+    "cast": [
+      "Amy Adams",
+      "Jeremy Renner",
+      "Forest Whitaker",
+      "Michael Stuhlbarg",
+      "Tzi Ma"
+    ],
+    "director": "Denis Villeneuve",
+    "poster_path": "/x2FJsf1ElAgr63Y3PNPtJrcmpoe.jpg"
+  },
+  {
+    "id": 438631,
+    "title": "Dune",
+    "genres": [
+      "Science Fiction",
+      "Adventure"
+    ],
+    "overview": "Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, must travel to the most dangerous planet in the universe to ensure the future of his family and his people.",
+    "keywords": [
+      "desert",
+      "sand worm",
+      "prophecy",
+      "spice",
+      "empire",
+      "chosen one"
+    ],
+    "cast": [
+      "Timothee Chalamet",
+      "Rebecca Ferguson",
+      "Oscar Isaac",
+      "Josh Brolin",
+      "Zendaya"
+    ],
+    "director": "Denis Villeneuve",
+    "poster_path": "/d5NXSklXo0qyIYkgV94XAgMIckC.jpg"
+  },
+  {
+    "id": 346364,
+    "title": "It",
+    "genres": [
+      "Horror",
+      "Thriller"
+    ],
+    "overview": "In a small town in Maine, seven children known as The Losers Club come face to face with life problems, bullies and a monster that takes the shape of a clown called Pennywise.",
+    "keywords": [
+      "clown",
+      "children",
+      "small town",
+      "fear",
+      "monster",
+      "friendship"
+    ],
+    "cast": [
+      "Jaeden Martell",
+      "Bill Skarsgard",
+      "Finn Wolfhard",
+      "Sophia Lillis",
+      "Jack Dylan Grazer"
+    ],
+    "director": "Andy Muschietti",
+    "poster_path": "/9E2y5Q7WlCVNEhP5GiVTjhEhx1o.jpg"
+  },
+  {
+    "id": 419704,
+    "title": "Ad Astra",
+    "genres": [
+      "Science Fiction",
+      "Drama"
+    ],
+    "overview": "The near future, a time when both hope and hardships drive humanity to look to the stars and beyond. While a mysterious phenomenon threatens to destroy life on planet Earth, astronaut Roy McBride undertakes a mission across the unforgiving expanse of space.",
+    "keywords": [
+      "space",
+      "astronaut",
+      "father son",
+      "neptune",
+      "isolation",
+      "journey"
+    ],
+    "cast": [
+      "Brad Pitt",
+      "Tommy Lee Jones",
+      "Ruth Negga",
+      "Liv Tyler",
+      "Donald Sutherland"
+    ],
+    "director": "James Gray",
+    "poster_path": "/xBHvZcjRiWyobQ9kxBhO6B2dtRI.jpg"
+  },
+  {
+    "id": 181808,
+    "title": "Star Wars: The Force Awakens",
+    "genres": [
+      "Adventure",
+      "Action",
+      "Science Fiction",
+      "Fantasy"
+    ],
+    "overview": "Thirty years after defeating the Galactic Empire, Han Solo and his allies face a new threat from the evil Kylo Ren and his army of Stormtroopers.",
+    "keywords": [
+      "space",
+      "jedi",
+      "force",
+      "resistance",
+      "first order",
+      "lightsaber"
+    ],
+    "cast": [
+      "Daisy Ridley",
+      "John Boyega",
+      "Oscar Isaac",
+      "Adam Driver",
+      "Harrison Ford"
+    ],
+    "director": "J.J. Abrams",
+    "poster_path": "/wqnLdwVXoBjKibFRR5U3y0jcwXJ.jpg"
+  },
+  {
+    "id": 286217,
+    "title": "The Martian",
+    "genres": [
+      "Drama",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "overview": "During a manned mission to Mars, Astronaut Mark Watney is presumed dead after a fierce storm and left behind by his crew. But Watney has survived and finds himself stranded and alone on the hostile planet.",
+    "keywords": [
+      "mars",
+      "survival",
+      "astronaut",
+      "nasa",
+      "stranded",
+      "science"
+    ],
+    "cast": [
+      "Matt Damon",
+      "Jessica Chastain",
+      "Kristen Wiig",
+      "Jeff Daniels",
+      "Michael Pena"
+    ],
+    "director": "Ridley Scott",
+    "poster_path": "/5BHuvQ6p9kfc091Z8RiFNhCwL4b.jpg"
+  },
+  {
+    "id": 194662,
+    "title": "Birdman",
+    "genres": [
+      "Drama",
+      "Comedy"
+    ],
+    "overview": "A washed-up actor who once played an iconic superhero must overcome his ego and family trouble as he mounts a Broadway play in a bid to reclaim his past glory.",
+    "keywords": [
+      "actor",
+      "broadway",
+      "ego",
+      "art",
+      "superhero",
+      "single take"
+    ],
+    "cast": [
+      "Michael Keaton",
+      "Edward Norton",
+      "Emma Stone",
+      "Zach Galifianakis",
+      "Naomi Watts"
+    ],
+    "director": "Alejandro Gonzalez Inarritu",
+    "poster_path": "/qJ2tW6WMUDux911BxIZ0sCZe90Y.jpg"
+  },
+  {
+    "id": 313369,
+    "title": "La La Land",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance",
+      "Music"
+    ],
+    "overview": "Mia, an aspiring actress, serves lattes to movie stars in between auditions and Sebastian, a jazz musician, scrapes by playing cocktail party gigs in dingy bars, but as success mounts they are faced with decisions that begin to fray the fragile fabric of their love affair.",
+    "keywords": [
+      "jazz",
+      "hollywood",
+      "dream",
+      "musician",
+      "actress",
+      "musical"
+    ],
+    "cast": [
+      "Ryan Gosling",
+      "Emma Stone",
+      "John Legend",
+      "Rosemarie DeWitt",
+      "J.K. Simmons"
+    ],
+    "director": "Damien Chazelle",
+    "poster_path": "/uDO8zWDhfWwoFdKS4fzkYNYHPtb.jpg"
+  },
+  {
+    "id": 314,
+    "title": "Catwoman",
+    "genres": [
+      "Action",
+      "Fantasy",
+      "Crime"
+    ],
+    "overview": "Patience Philips seems destined to spend the rest of her life as a meek and mousy pushover. But when she's murdered by an employee of a powerful cosmetics company her transformation begins.",
+    "keywords": [
+      "superhero",
+      "dc comics",
+      "cat",
+      "cosmetics",
+      "transformation",
+      "villain"
+    ],
+    "cast": [
+      "Halle Berry",
+      "Benjamin Bratt",
+      "Sharon Stone",
+      "Lambert Wilson",
+      "Frances Conroy"
+    ],
+    "director": "Pitof",
+    "poster_path": "/tMHU80qQSArtzNamHFEGQWRBRAo.jpg"
+  },
+  {
+    "id": 475557,
+    "title": "Joker",
+    "genres": [
+      "Crime",
+      "Thriller",
+      "Drama"
+    ],
+    "overview": "During the 1980s, a failed stand-up comedian is driven insane and turns to a life of crime and chaos in Gotham City while becoming an infamous psychopathic criminal figure.",
+    "keywords": [
+      "dc comics",
+      "villain",
+      "mental illness",
+      "comedian",
+      "gotham",
+      "origin story"
+    ],
+    "cast": [
+      "Joaquin Phoenix",
+      "Robert De Niro",
+      "Zazie Beetz",
+      "Frances Conroy",
+      "Brett Cullen"
+    ],
+    "director": "Todd Phillips",
+    "poster_path": "/udDclJoHjfjb8Ekgsd4FDteOkCU.jpg"
+  },
+  {
+    "id": 372058,
+    "title": "Your Name",
+    "genres": [
+      "Animation",
+      "Romance",
+      "Drama"
+    ],
+    "overview": "High schoolers Mitsuha and Taki are complete strangers living separate lives. But one night, they suddenly switch places. Mitsuha wakes up in Taki's body, and he in hers.",
+    "keywords": [
+      "body swap",
+      "comet",
+      "anime",
+      "love story",
+      "time",
+      "fate"
+    ],
+    "cast": [
+      "Ryunosuke Kamiki",
+      "Mone Kamishiraishi",
+      "Ryo Narita",
+      "Aoi Yuki",
+      "Nobunaga Shimazaki"
+    ],
+    "director": "Makoto Shinkai",
+    "poster_path": "/q719jXXEzOoYaps6babgKnONONX.jpg"
+  },
+  {
+    "id": 128,
+    "title": "Princess Mononoke",
+    "genres": [
+      "Adventure",
+      "Fantasy",
+      "Animation"
+    ],
+    "overview": "On a journey to find the cure for a curse, Ashitaka finds himself in the middle of a war between the forest gods and Tatara, a mining colony. In this quest he also meets San, the Mononoke Hime.",
+    "keywords": [
+      "anime",
+      "forest",
+      "gods",
+      "nature",
+      "princess",
+      "curse"
+    ],
+    "cast": [
+      "Yoji Matsuda",
+      "Yuriko Ishida",
+      "Yuko Tanaka",
+      "Billy Crudup",
+      "Claire Danes"
+    ],
+    "director": "Hayao Miyazaki",
+    "poster_path": "/jHWmNr7m544fJ8eItsfNk8fs2Ed.jpg"
+  },
+  {
+    "id": 129,
+    "title": "Spirited Away",
+    "genres": [
+      "Animation",
+      "Family",
+      "Fantasy"
+    ],
+    "overview": "A young girl, Chihiro, becomes trapped in a strange new world of spirits. When her parents undergo a mysterious transformation, she must call upon the courage she never knew she had to free her family.",
+    "keywords": [
+      "anime",
+      "spirit",
+      "bathhouse",
+      "magic",
+      "coming of age",
+      "fantasy"
+    ],
+    "cast": [
+      "Rumi Hiiragi",
+      "Miyu Irino",
+      "Mari Natsuki",
+      "Bunta Sugawara",
+      "Daveigh Chase"
+    ],
+    "director": "Hayao Miyazaki",
+    "poster_path": "/39wmItIWsg5sZMyRUlLSakR6cVJ.jpg"
+  },
+  {
+    "id": 497,
+    "title": "The Green Mile",
+    "genres": [
+      "Fantasy",
+      "Drama",
+      "Crime"
+    ],
+    "overview": "A supernatural tale set on death row in a Southern prison, where gentle giant John Coffey possesses the mysterious power to heal people's ailments.",
+    "keywords": [
+      "prison",
+      "death row",
+      "supernatural",
+      "healing",
+      "miracle",
+      "guard"
+    ],
+    "cast": [
+      "Tom Hanks",
+      "Michael Clarke Duncan",
+      "David Morse",
+      "Bonnie Hunt",
+      "James Cromwell"
+    ],
+    "director": "Frank Darabont",
+    "poster_path": "/o0lO84GI7xrczqiskqlQP1sYKTp.jpg"
+  },
+  {
+    "id": 389,
+    "title": "12 Angry Men",
+    "genres": [
+      "Drama"
+    ],
+    "overview": "The defense and the prosecution have rested and the jury is filing into the jury room to decide if a young Spanish-American is guilty or innocent of murdering his father.",
+    "keywords": [
+      "jury",
+      "trial",
+      "justice",
+      "debate",
+      "prejudice",
+      "courtroom"
+    ],
+    "cast": [
+      "Henry Fonda",
+      "Lee J. Cobb",
+      "Martin Balsam",
+      "John Fiedler",
+      "E.G. Marshall"
+    ],
+    "director": "Sidney Lumet",
+    "poster_path": "/ppd84D2i9W8jXmsyJ2qWbyYbo8C.jpg"
+  },
+  {
+    "id": 372754,
+    "title": "Boy Erased",
+    "genres": [
+      "Drama"
+    ],
+    "overview": "The son of a Baptist preacher is forced to participate in a church-supported gay conversion therapy program after being forcibly outed to his parents.",
+    "keywords": [
+      "conversion therapy",
+      "religion",
+      "identity",
+      "family",
+      "coming of age",
+      "lgbtq"
+    ],
+    "cast": [
+      "Lucas Hedges",
+      "Nicole Kidman",
+      "Russell Crowe",
+      "Joel Edgerton",
+      "Xavier Dolan"
+    ],
+    "director": "Joel Edgerton",
+    "poster_path": "/cRwfFhEzTBbBIZf3uYxY3mqgfYq.jpg"
+  },
+  {
+    "id": 644479,
+    "title": "Prey",
+    "genres": [
+      "Science Fiction",
+      "Action",
+      "Thriller"
+    ],
+    "overview": "When danger threatens her camp, the fierce and highly skilled Comanche warrior Naru sets out to protect her people. But the prey she stalks turns out to be a highly evolved alien predator with a technically advanced arsenal.",
+    "keywords": [
+      "alien",
+      "predator",
+      "warrior",
+      "native american",
+      "survival",
+      "hunt"
+    ],
+    "cast": [
+      "Amber Midthunder",
+      "Dakota Beavers",
+      "Dane DiLiegro",
+      "Stormee Kipp",
+      "Michelle Thrush"
+    ],
+    "director": "Dan Trachtenberg",
+    "poster_path": "/ujr5pztc1oitbe7ViMUOilFaJ7s.jpg"
+  },
+  {
+    "id": 429617,
+    "title": "Spider-Man: Far From Home",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "overview": "Peter Parker and his friends go on a summer trip to Europe. However, they will hardly be able to rest as Peter will have to agree to help Nick Fury uncover the mystery of several elemental creature attacks.",
+    "keywords": [
+      "superhero",
+      "marvel",
+      "spider-man",
+      "europe",
+      "illusion",
+      "vacation"
+    ],
+    "cast": [
+      "Tom Holland",
+      "Jake Gyllenhaal",
+      "Zendaya",
+      "Samuel L. Jackson",
+      "Marisa Tomei"
+    ],
+    "director": "Jon Watts",
+    "poster_path": "/rjbNpRMoVvqHmhmGX9BX3LAYaqp.jpg"
+  },
+  {
+    "id": 634649,
+    "title": "Spider-Man: No Way Home",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "overview": "Peter Parker is unmasked and no longer able to separate his normal life from the high-stakes of being a super-hero. When he asks for help from Doctor Strange the stakes become even more dangerous.",
+    "keywords": [
+      "superhero",
+      "marvel",
+      "spider-man",
+      "multiverse",
+      "identity",
+      "magic"
+    ],
+    "cast": [
+      "Tom Holland",
+      "Zendaya",
+      "Benedict Cumberbatch",
+      "Jacob Batalon",
+      "Willem Dafoe"
+    ],
+    "director": "Jon Watts",
+    "poster_path": "/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg"
+  },
+  {
+    "id": 414906,
+    "title": "The Batman",
+    "genres": [
+      "Crime",
+      "Mystery",
+      "Thriller"
+    ],
+    "overview": "In his second year of fighting crime, Batman uncovers corruption in Gotham City that connects to his own family while facing a serial killer known as the Riddler.",
+    "keywords": [
+      "superhero",
+      "dc comics",
+      "detective",
+      "corruption",
+      "serial killer",
+      "gotham"
+    ],
+    "cast": [
+      "Robert Pattinson",
+      "Zoe Kravitz",
+      "Paul Dano",
+      "Jeffrey Wright",
+      "Colin Farrell"
+    ],
+    "director": "Matt Reeves",
+    "poster_path": "/74xTEgt7R36Fpooo50r9T25onhq.jpg"
+  },
+  {
+    "id": 500,
+    "title": "Reservoir Dogs",
+    "genres": [
+      "Crime",
+      "Thriller"
+    ],
+    "overview": "After a simple jewelry heist goes terribly wrong, the surviving criminals begin to suspect that one of them is a police informant.",
+    "keywords": [
+      "heist",
+      "crime",
+      "police",
+      "double cross",
+      "violence",
+      "nonlinear"
+    ],
+    "cast": [
+      "Harvey Keitel",
+      "Tim Roth",
+      "Michael Madsen",
+      "Chris Penn",
+      "Steve Buscemi"
+    ],
+    "director": "Quentin Tarantino",
+    "poster_path": "/xi8Iu6qyTfyZVDT0ZI1P2mtLhMY.jpg"
+  },
+  {
+    "id": 568124,
+    "title": "Encanto",
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Family",
+      "Fantasy"
+    ],
+    "overview": "The tale of an extraordinary family, the Madrigals, who live hidden in the mountains of Colombia, in a magical house, in a vibrant town, in a wondrous, charmed place called an Encanto.",
+    "keywords": [
+      "magic",
+      "family",
+      "colombia",
+      "powers",
+      "animated",
+      "musical"
+    ],
+    "cast": [
+      "Stephanie Beatriz",
+      "John Leguizamo",
+      "Maria Cecilia Botero",
+      "Jessica Darrow",
+      "Wilmer Valderrama"
+    ],
+    "director": "Jared Bush",
+    "poster_path": "/4j0PNHkMr5ax3IA8tjtxcmPU3QT.jpg"
+  },
+  {
+    "id": 324857,
+    "title": "Spider-Man: Into the Spider-Verse",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Animation",
+      "Science Fiction"
+    ],
+    "overview": "Miles Morales is juggling his life between being a middle school student and becoming the new Spider-Man. When Wilson Fisk uses a super collider, another Spider-Man from another dimension, Peter Parker, accidentally ends up in Miles' dimension.",
+    "keywords": [
+      "superhero",
+      "animated",
+      "multiverse",
+      "spider-man",
+      "marvel",
+      "coming of age"
+    ],
+    "cast": [
+      "Shameik Moore",
+      "Jake Johnson",
+      "Hailee Steinfeld",
+      "Mahershala Ali",
+      "Nicolas Cage"
+    ],
+    "director": "Bob Persichetti",
+    "poster_path": "/iiZZdoQBEYBv6id8su7ImL0oCbD.jpg"
+  },
+  {
+    "id": 585,
+    "title": "Monsters, Inc.",
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Family"
+    ],
+    "overview": "Lovable Sulley and his evil sidekick Mike Wazowski are the top scare team at Monsters, Inc., the scream-processing factory in Monstropolis. When a girl named Boo wanders into their world, it's the monsters who are scared silly.",
+    "keywords": [
+      "monsters",
+      "child",
+      "door",
+      "scare",
+      "friendship",
+      "pixar"
+    ],
+    "cast": [
+      "John Goodman",
+      "Billy Crystal",
+      "Steve Buscemi",
+      "James Coburn",
+      "Jennifer Tilly"
+    ],
+    "director": "Pete Docter",
+    "poster_path": "/sgheSKxZkttIe8ONsf2smuXrcaX.jpg"
+  },
+  {
+    "id": 447365,
+    "title": "Guardians of the Galaxy Vol. 3",
+    "genres": [
+      "Science Fiction",
+      "Adventure",
+      "Action"
+    ],
+    "overview": "Peter Quill, still reeling from the loss of Gamora, must rally his team around him to defend the universe along with protecting one of their own.",
+    "keywords": [
+      "superhero",
+      "marvel",
+      "space",
+      "team",
+      "raccoon",
+      "friendship"
+    ],
+    "cast": [
+      "Chris Pratt",
+      "Zoe Saldana",
+      "Dave Bautista",
+      "Bradley Cooper",
+      "Karen Gillan"
+    ],
+    "director": "James Gunn",
+    "poster_path": "/r2J02Z2OpNTctfOSN1Ydgii51I3.jpg"
+  },
+  {
+    "id": 671,
+    "title": "Harry Potter and the Philosopher's Stone",
+    "genres": [
+      "Adventure",
+      "Fantasy"
+    ],
+    "overview": "Harry Potter has lived under the stairs at his aunt and uncle's house his whole life. But on his 11th birthday, he learns he's a powerful wizard with a place waiting for him at the Hogwarts School of Witchcraft and Wizardry.",
+    "keywords": [
+      "magic",
+      "wizard",
+      "school",
+      "chosen one",
+      "friendship",
+      "fantasy"
+    ],
+    "cast": [
+      "Daniel Radcliffe",
+      "Rupert Grint",
+      "Emma Watson",
+      "Richard Harris",
+      "Alan Rickman"
+    ],
+    "director": "Chris Columbus",
+    "poster_path": "/wJprYsVwcYtqbRWlBjUyhPOVYcP.jpg"
+  },
+  {
+    "id": 674,
+    "title": "Harry Potter and the Goblet of Fire",
+    "genres": [
+      "Adventure",
+      "Fantasy"
+    ],
+    "overview": "Harry starts his fourth year at Hogwarts, competes in the treacherous Triwizard Tournament and faces the evil Lord Voldemort.",
+    "keywords": [
+      "magic",
+      "wizard",
+      "tournament",
+      "dark lord",
+      "dragons",
+      "school"
+    ],
+    "cast": [
+      "Daniel Radcliffe",
+      "Emma Watson",
+      "Rupert Grint",
+      "Ralph Fiennes",
+      "Michael Gambon"
+    ],
+    "director": "Mike Newell",
+    "poster_path": "/fECBtHlr0RB3foNHDiCBXeg9Bv9.jpg"
+  },
+  {
+    "id": 12444,
+    "title": "Harry Potter and the Deathly Hallows: Part 2",
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "overview": "Harry, Ron and Hermione walk away from their last year at Hogwarts to find and destroy the remaining Horcruxes, putting an end to Voldemort's bid for immortality.",
+    "keywords": [
+      "magic",
+      "wizard",
+      "battle",
+      "dark lord",
+      "sacrifice",
+      "final"
+    ],
+    "cast": [
+      "Daniel Radcliffe",
+      "Rupert Grint",
+      "Emma Watson",
+      "Alan Rickman",
+      "Ralph Fiennes"
+    ],
+    "director": "David Yates",
+    "poster_path": "/c54HpQmuwXjHq2C9wmoD37Anbhg.jpg"
+  },
+  {
+    "id": 37724,
+    "title": "Skyfall",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Thriller"
+    ],
+    "overview": "When Bond's latest assignment goes gravely wrong, agents around the world are exposed and MI6 is attacked. M must turn to her most trusted agent to fix the mess, with a villain unlike any the agency has faced before.",
+    "keywords": [
+      "spy",
+      "james bond",
+      "mi6",
+      "espionage",
+      "villain",
+      "agent"
+    ],
+    "cast": [
+      "Daniel Craig",
+      "Javier Bardem",
+      "Judi Dench",
+      "Ralph Fiennes",
+      "Naomie Harris"
+    ],
+    "director": "Sam Mendes",
+    "poster_path": "/iYFOkGLWJMd2dQxnCSMimK1Le3P.jpg"
+  },
+  {
+    "id": 297762,
+    "title": "Wonder Woman",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "overview": "An Amazon princess comes to the world of Man in the grips of the First World War to confront the forces of evil and bring an end to human conflict.",
+    "keywords": [
+      "superhero",
+      "dc comics",
+      "amazon",
+      "world war i",
+      "warrior",
+      "princess"
+    ],
+    "cast": [
+      "Gal Gadot",
+      "Chris Pine",
+      "Robin Wright",
+      "Connie Nielsen",
+      "David Thewlis"
+    ],
+    "director": "Patty Jenkins",
+    "poster_path": "/gfJGlDaHuWimErCr5Qlxl3VIFJB.jpg"
+  },
+  {
+    "id": 603692,
+    "title": "John Wick: Chapter 4",
+    "genres": [
+      "Action",
+      "Thriller",
+      "Crime"
+    ],
+    "overview": "With the price on his head ever increasing, John Wick uncovers a path to defeating The High Table. But before he can earn his freedom, Wick must face off against a new enemy.",
+    "keywords": [
+      "hitman",
+      "assassin",
+      "revenge",
+      "martial arts",
+      "action",
+      "bounty"
+    ],
+    "cast": [
+      "Keanu Reeves",
+      "Donnie Yen",
+      "Bill Skarsgard",
+      "Laurence Fishburne",
+      "Ian McShane"
+    ],
+    "director": "Chad Stahelski",
+    "poster_path": "/vZloFAK7NmvMGKE7LPkHpEItn3a.jpg"
+  },
+  {
+    "id": 508442,
+    "title": "Soul",
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Drama",
+      "Fantasy",
+      "Music"
+    ],
+    "overview": "Joe Gardner is a middle school teacher with a love for jazz music and a dream to perform at the best jazz club in town. However, a misstep takes him from the streets of New York City to The Great Before.",
+    "keywords": [
+      "afterlife",
+      "jazz",
+      "purpose",
+      "soul",
+      "music",
+      "pixar"
+    ],
+    "cast": [
+      "Jamie Foxx",
+      "Tina Fey",
+      "Graham Norton",
+      "Rachel House",
+      "Alice Braga"
+    ],
+    "director": "Pete Docter",
+    "poster_path": "/hm58Jw4Lw8OIeECIq5qyPYhAeRJ.jpg"
+  },
+  {
+    "id": 120467,
+    "title": "The Grand Budapest Hotel",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "overview": "The Grand Budapest Hotel tells of a legendary concierge at a famous European hotel between the wars and his friendship with a young employee who becomes his trusted protege.",
+    "keywords": [
+      "hotel",
+      "concierge",
+      "europe",
+      "murder",
+      "quirky",
+      "adventure"
+    ],
+    "cast": [
+      "Ralph Fiennes",
+      "Tony Revolori",
+      "Saoirse Ronan",
+      "F. Murray Abraham",
+      "Adrien Brody"
+    ],
+    "director": "Wes Anderson",
+    "poster_path": "/eWDyoRGUimlyG1ntcGdQGY5WDKn.jpg"
+  },
+  {
+    "id": 11321,
+    "title": "WALL-E",
+    "genres": [
+      "Animation",
+      "Family",
+      "Science Fiction"
+    ],
+    "overview": "WALL-E is the last robot left on an Earth that has been overrun with garbage and all humans have fled to outer space. For 700 years he has continued to try and clean up the mess, but has developed some rather interesting human-like qualities.",
+    "keywords": [
+      "robot",
+      "earth",
+      "love",
+      "space",
+      "garbage",
+      "pixar",
+      "environment"
+    ],
+    "cast": [
+      "Ben Burtt",
+      "Elissa Knight",
+      "Jeff Garlin",
+      "Fred Willard",
+      "John Ratzenberger"
+    ],
+    "director": "Andrew Stanton",
+    "poster_path": "/hbhH1N6EdP1M7tGJyqTJywsH3FD.jpg"
+  },
+  {
+    "id": 398818,
+    "title": "Call Me by Your Name",
+    "genres": [
+      "Romance",
+      "Drama"
+    ],
+    "overview": "In the summer of 1983, 17 year old Elio begins a relationship with visiting Oliver, his father's research assistant, in Italy.",
+    "keywords": [
+      "summer",
+      "italy",
+      "first love",
+      "coming of age",
+      "romance",
+      "youth"
+    ],
+    "cast": [
+      "Timothee Chalamet",
+      "Armie Hammer",
+      "Michael Stuhlbarg",
+      "Amira Casar",
+      "Esther Garrel"
+    ],
+    "director": "Luca Guadagnino",
+    "poster_path": "/nPTjj6ZfBXXBwOhd7iN3XNW2dQB.jpg"
+  },
+  {
+    "id": 581734,
+    "title": "Nomadland",
+    "genres": [
+      "Drama"
+    ],
+    "overview": "A woman who, after the economic collapse of a company town in rural Nevada, embarks on a journey through the American West, living as a modern-day nomad in a van.",
+    "keywords": [
+      "nomad",
+      "van life",
+      "american west",
+      "poverty",
+      "freedom",
+      "solitude"
+    ],
+    "cast": [
+      "Frances McDormand",
+      "David Strathairn",
+      "Linda May",
+      "Swankie",
+      "Bob Wells"
+    ],
+    "director": "Chloe Zhao",
+    "poster_path": "/66GUmWpTHgMFyc38FWGng2YhYCi.jpg"
+  },
+  {
+    "id": 353081,
+    "title": "Mission: Impossible - Fallout",
+    "genres": [
+      "Action",
+      "Adventure"
+    ],
+    "overview": "When an IMF mission ends badly, the world is faced with dire consequences. As Ethan Hunt takes it upon himself to fulfill his original briefing, the CIA begins to question his loyalty.",
+    "keywords": [
+      "spy",
+      "mission",
+      "action",
+      "nuclear",
+      "helicopter",
+      "agent"
+    ],
+    "cast": [
+      "Tom Cruise",
+      "Henry Cavill",
+      "Ving Rhames",
+      "Simon Pegg",
+      "Rebecca Ferguson"
+    ],
+    "director": "Christopher McQuarrie",
+    "poster_path": "/wb49DptqhDJJFNJkd7EQa0GwJYK.jpg"
+  },
+  {
+    "id": 8587,
+    "title": "The Lion King",
+    "genres": [
+      "Animation",
+      "Family",
+      "Drama"
+    ],
+    "overview": "A young lion prince is cast out of his pride by his cruel uncle, who claims he killed his father. While in exile, the cub grows up and meets outcast friends before returning to challenge his uncle to unite his homeland.",
+    "keywords": [
+      "lion",
+      "africa",
+      "prince",
+      "coming of age",
+      "animated",
+      "family"
+    ],
+    "cast": [
+      "Matthew Broderick",
+      "Jeremy Irons",
+      "James Earl Jones",
+      "Moira Kelly",
+      "Nathan Lane"
+    ],
+    "director": "Roger Allers",
+    "poster_path": "/sKCr78MXSLixwmZ8DyJLrpMsd15.jpg"
+  },
+  {
+    "id": 11036,
+    "title": "The Notebook",
+    "genres": [
+      "Romance",
+      "Drama"
+    ],
+    "overview": "An epic love story centered around an older man who reads aloud to an older, bedridden woman whom he regularly visits. From a faded notebook, the old man's words bring to life the story they hold.",
+    "keywords": [
+      "love story",
+      "memory",
+      "summer",
+      "class difference",
+      "romance",
+      "aging"
+    ],
+    "cast": [
+      "Ryan Gosling",
+      "Rachel McAdams",
+      "James Garner",
+      "Gena Rowlands",
+      "Sam Shepard"
+    ],
+    "director": "Nick Cassavetes",
+    "poster_path": "/rNzQyW4f8B8cQeg7Dgj3n6eT5k9.jpg"
+  },
+  {
+    "id": 73,
+    "title": "American History X",
+    "genres": [
+      "Drama"
+    ],
+    "overview": "A former neo-nazi skinhead tries to prevent his younger brother from going down the same wrong path that he did.",
+    "keywords": [
+      "racism",
+      "redemption",
+      "hate",
+      "prison",
+      "brother",
+      "neo-nazi"
+    ],
+    "cast": [
+      "Edward Norton",
+      "Edward Furlong",
+      "Beverly D'Angelo",
+      "Avery Brooks",
+      "Stacy Keach"
+    ],
+    "director": "Tony Kaye",
+    "poster_path": "/euypWkaYFOLiDNCkU1RPPILnVRp.jpg"
+  },
+  {
+    "id": 429,
+    "title": "The Good, the Bad and the Ugly",
+    "genres": [
+      "Western"
+    ],
+    "overview": "While the Civil War rages between the Union and the Confederacy, three men – a quiet loner, a ruthless assassin, and a Mexican bandit – comb the American Southwest in search of a stolen treasure in gold.",
+    "keywords": [
+      "western",
+      "civil war",
+      "treasure",
+      "gold",
+      "gunfight",
+      "desert"
+    ],
+    "cast": [
+      "Clint Eastwood",
+      "Eli Wallach",
+      "Lee Van Cleef",
+      "Aldo Giuffre",
+      "Luigi Pistilli"
+    ],
+    "director": "Sergio Leone",
+    "poster_path": "/bX2xnavhMYjWDoZp1VM6VnU1xwe.jpg"
+  },
+  {
+    "id": 769,
+    "title": "GoodFellas",
+    "genres": [
+      "Drama",
+      "Crime"
+    ],
+    "overview": "The true story of Henry Hill, a half-Irish, half-Sicilian Brooklyn kid who is adopted by neighbourhood gangsters at an early age and climbs the ranks of a Mafia family under the guidance of Jimmy Conway.",
+    "keywords": [
+      "mafia",
+      "gangster",
+      "crime",
+      "true story",
+      "rise and fall",
+      "organized crime"
+    ],
+    "cast": [
+      "Robert De Niro",
+      "Ray Liotta",
+      "Joe Pesci",
+      "Lorraine Bracco",
+      "Paul Sorvino"
+    ],
+    "director": "Martin Scorsese",
+    "poster_path": "/aKuFiU82s5ISJpGZp7YkIr3kCUd.jpg"
+  },
+  {
+    "id": 240,
+    "title": "The Godfather Part II",
+    "genres": [
+      "Drama",
+      "Crime"
+    ],
+    "overview": "In the continuing saga of the Corleone crime family, a young Vito Corleone grows up in Sicily and in 1910s New York. In the 1950s, Michael Corleone attempts to expand the family business into Las Vegas, Hollywood and Cuba.",
+    "keywords": [
+      "mafia",
+      "crime family",
+      "sequel",
+      "immigration",
+      "power",
+      "cuba"
+    ],
+    "cast": [
+      "Al Pacino",
+      "Robert De Niro",
+      "Robert Duvall",
+      "Diane Keaton",
+      "John Cazale"
+    ],
+    "director": "Francis Ford Coppola",
+    "poster_path": "/hek3koDUyRQk7FIhPXsa6mT2Zc3.jpg"
+  },
+  {
+    "id": 637,
+    "title": "Life Is Beautiful",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance",
+      "War"
+    ],
+    "overview": "A touching story of an Italian book seller of Jewish ancestry who lives in his own little fairy tale. His creative and joyful character helps him through the horrors of the Nazi concentration camp.",
+    "keywords": [
+      "holocaust",
+      "father son",
+      "concentration camp",
+      "humor",
+      "love",
+      "survival"
+    ],
+    "cast": [
+      "Roberto Benigni",
+      "Nicoletta Braschi",
+      "Giorgio Cantarini",
+      "Giustino Durano",
+      "Horst Buchholz"
+    ],
+    "director": "Roberto Benigni",
+    "poster_path": "/74hLDKjD5aGYOotO6esUVaeISa2.jpg"
+  },
+  {
+    "id": 568332,
+    "title": "Everything Everywhere All at Once",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Science Fiction"
+    ],
+    "overview": "An aging Chinese immigrant is swept up in an insane adventure, where she alone can save what's important to her by connecting with the lives she could have led in other universes.",
+    "keywords": [
+      "multiverse",
+      "family",
+      "immigration",
+      "martial arts",
+      "absurdist",
+      "mother daughter"
+    ],
+    "cast": [
+      "Michelle Yeoh",
+      "Ke Huy Quan",
+      "Stephanie Hsu",
+      "Jamie Lee Curtis",
+      "James Hong"
+    ],
+    "director": "Daniel Kwan",
+    "poster_path": "/w3LxiVYdWWRvEVdn5RYq6jIqkb6.jpg"
+  },
+  {
+    "id": 550988,
+    "title": "Free Guy",
+    "genres": [
+      "Comedy",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "overview": "A bank teller discovers he is actually a background player in an open-world video game and decides to become the hero of his own story.",
+    "keywords": [
+      "video game",
+      "virtual reality",
+      "npc",
+      "comedy",
+      "hero",
+      "self-discovery"
+    ],
+    "cast": [
+      "Ryan Reynolds",
+      "Jodie Comer",
+      "Taika Waititi",
+      "Joe Keery",
+      "Lil Rel Howery"
+    ],
+    "director": "Shawn Levy",
+    "poster_path": "/xmbU4JTUm8rsdtn7Y3Fcm30GpeT.jpg"
+  },
+  {
+    "id": 346364,
+    "title": "The Conjuring",
+    "genres": [
+      "Horror",
+      "Thriller"
+    ],
+    "overview": "Paranormal investigators Ed and Lorraine Warren work to help a family terrorized by a dark presence in their farmhouse.",
+    "keywords": [
+      "haunted house",
+      "exorcism",
+      "demon",
+      "paranormal",
+      "true story",
+      "family"
+    ],
+    "cast": [
+      "Vera Farmiga",
+      "Patrick Wilson",
+      "Lili Taylor",
+      "Ron Livingston",
+      "Shanley Caswell"
+    ],
+    "director": "James Wan",
+    "poster_path": "/9E2y5Q7WlCVNEhP5GiVTjhEhx1o.jpg"
+  },
+  {
+    "id": 694,
+    "title": "The Shining",
+    "genres": [
+      "Horror",
+      "Thriller"
+    ],
+    "overview": "Jack Torrance accepts a caretaker job at the Overlook Hotel, where he, along with his wife Wendy and their son Danny, must live isolated from the rest of the world for the winter.",
+    "keywords": [
+      "hotel",
+      "isolation",
+      "madness",
+      "supernatural",
+      "winter",
+      "psychic"
+    ],
+    "cast": [
+      "Jack Nicholson",
+      "Shelley Duvall",
+      "Danny Lloyd",
+      "Scatman Crothers",
+      "Barry Nelson"
+    ],
+    "director": "Stanley Kubrick",
+    "poster_path": "/b6ko0IKC8MdYBBPkkA1aBPLe2yz.jpg"
+  },
+  {
+    "id": 539,
+    "title": "Psycho",
+    "genres": [
+      "Drama",
+      "Horror",
+      "Thriller"
+    ],
+    "overview": "When larcenous real estate clerk Marion Crane goes on the lam with a wad of cash and checks into a remote motel, she encounters the motel's mysterious owner, Norman Bates.",
+    "keywords": [
+      "motel",
+      "serial killer",
+      "shower",
+      "suspense",
+      "mother",
+      "madness"
+    ],
+    "cast": [
+      "Anthony Perkins",
+      "Janet Leigh",
+      "Vera Miles",
+      "John Gavin",
+      "Martin Balsam"
+    ],
+    "director": "Alfred Hitchcock",
+    "poster_path": "/yz4QVqPx3h1hD1DfqqQkCq3rmxW.jpg"
+  },
+  {
+    "id": 489,
+    "title": "Good Will Hunting",
+    "genres": [
+      "Drama"
+    ],
+    "overview": "Will Hunting has a genius-level IQ but chooses to work as a janitor at MIT. When his talents are discovered by a professor, he is paired with a psychologist to help him with his troubled past.",
+    "keywords": [
+      "genius",
+      "therapy",
+      "MIT",
+      "working class",
+      "friendship",
+      "potential"
+    ],
+    "cast": [
+      "Matt Damon",
+      "Robin Williams",
+      "Ben Affleck",
+      "Minnie Driver",
+      "Stellan Skarsgard"
+    ],
+    "director": "Gus Van Sant",
+    "poster_path": "/bFv6ACzAdSEmsCnoIdgDDFzSqvX.jpg"
+  },
+  {
+    "id": 745,
+    "title": "The Sixth Sense",
+    "genres": [
+      "Mystery",
+      "Thriller",
+      "Drama"
+    ],
+    "overview": "A boy who communicates with spirits seeks the help of a disheartened child psychologist.",
+    "keywords": [
+      "ghost",
+      "child",
+      "psychologist",
+      "twist ending",
+      "supernatural",
+      "dead"
+    ],
+    "cast": [
+      "Bruce Willis",
+      "Haley Joel Osment",
+      "Toni Collette",
+      "Olivia Williams",
+      "Donnie Wahlberg"
+    ],
+    "director": "M. Night Shyamalan",
+    "poster_path": "/4HWAQu28e2yaWrtupFPGFkdNU7V.jpg"
+  },
+  {
+    "id": 11324,
+    "title": "Shutter Island",
+    "genres": [
+      "Drama",
+      "Thriller",
+      "Mystery"
+    ],
+    "overview": "World War II soldier-turned-U.S. Marshal Teddy Daniels investigates the disappearance of a patient from a hospital for the criminally insane, but his efforts are compromised by troubling visions and his own dark past.",
+    "keywords": [
+      "asylum",
+      "investigation",
+      "twist",
+      "island",
+      "paranoia",
+      "mental illness"
+    ],
+    "cast": [
+      "Leonardo DiCaprio",
+      "Mark Ruffalo",
+      "Ben Kingsley",
+      "Michelle Williams",
+      "Emily Mortimer"
+    ],
+    "director": "Martin Scorsese",
+    "poster_path": "/4GDy0PHYX3VRXUtwK5ysFbg3kEm.jpg"
+  },
+  {
+    "id": 106646,
+    "title": "The Wolf of Wall Street",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Comedy"
+    ],
+    "overview": "A New York stockbroker refuses to cooperate in a large securities fraud case involving corruption on Wall Street, corporate banking world and mob infiltration.",
+    "keywords": [
+      "wall street",
+      "fraud",
+      "stockbroker",
+      "excess",
+      "drugs",
+      "true story"
+    ],
+    "cast": [
+      "Leonardo DiCaprio",
+      "Jonah Hill",
+      "Margot Robbie",
+      "Matthew McConaughey",
+      "Kyle Chandler"
+    ],
+    "director": "Martin Scorsese",
+    "poster_path": "/34m2tygAYBGqA9MXKhRDtzYd4MR.jpg"
+  },
+  {
+    "id": 280,
+    "title": "Terminator 2: Judgment Day",
+    "genres": [
+      "Action",
+      "Thriller",
+      "Science Fiction"
+    ],
+    "overview": "Nearly 10 years have passed since Sarah Connor was targeted for termination by a cyborg from the future. Now her son, John, the future leader of the resistance, is the target.",
+    "keywords": [
+      "robot",
+      "time travel",
+      "cyborg",
+      "future",
+      "artificial intelligence",
+      "sequel"
+    ],
+    "cast": [
+      "Arnold Schwarzenegger",
+      "Linda Hamilton",
+      "Edward Furlong",
+      "Robert Patrick",
+      "Joe Morton"
+    ],
+    "director": "James Cameron",
+    "poster_path": "/weVXMD5QBGeQil4HEATZqAkXFpY.jpg"
+  },
+  {
+    "id": 103,
+    "title": "Taxi Driver",
+    "genres": [
+      "Drama",
+      "Crime"
+    ],
+    "overview": "A mentally unstable Vietnam War veteran works as a nighttime taxi driver in New York City where the perceived decadence and sleaze fuels his urge for violent action.",
+    "keywords": [
+      "taxi",
+      "vietnam veteran",
+      "loneliness",
+      "new york",
+      "vigilante",
+      "insomnia"
+    ],
+    "cast": [
+      "Robert De Niro",
+      "Jodie Foster",
+      "Cybill Shepherd",
+      "Harvey Keitel",
+      "Albert Brooks"
+    ],
+    "director": "Martin Scorsese",
+    "poster_path": "/ekstpH614fwDX8DUln1a2Grk47J.jpg"
+  },
+  {
+    "id": 453395,
+    "title": "Doctor Strange in the Multiverse of Madness",
+    "genres": [
+      "Fantasy",
+      "Action",
+      "Adventure"
+    ],
+    "overview": "Doctor Strange, with the help of mystical allies both old and new, traverses the mind-bending and dangerous alternate realities of the Multiverse to confront a mysterious new adversary.",
+    "keywords": [
+      "superhero",
+      "marvel",
+      "multiverse",
+      "magic",
+      "sorcerer",
+      "dimension"
+    ],
+    "cast": [
+      "Benedict Cumberbatch",
+      "Elizabeth Olsen",
+      "Chiwetel Ejiofor",
+      "Benedict Wong",
+      "Xochitl Gomez"
+    ],
+    "director": "Sam Raimi",
+    "poster_path": "/9Gtg2DzBhmYamXBS1hKAhiwbBKS.jpg"
+  },
+  {
+    "id": 284054,
+    "title": "Black Panther",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "overview": "After the events of Captain America: Civil War, King T'Challa returns home to the reclusive, technologically advanced African nation of Wakanda to serve as his country's new leader.",
+    "keywords": [
+      "superhero",
+      "marvel",
+      "wakanda",
+      "king",
+      "vibranium",
+      "africa"
+    ],
+    "cast": [
+      "Chadwick Boseman",
+      "Michael B. Jordan",
+      "Lupita Nyong'o",
+      "Danai Gurira",
+      "Letitia Wright"
+    ],
+    "director": "Ryan Coogler",
+    "poster_path": "/uxzzxijgPIY7slzFvMotPv8wjKA.jpg"
+  },
+  {
+    "id": 354912,
+    "title": "Coco",
+    "genres": [
+      "Animation",
+      "Family",
+      "Fantasy",
+      "Music"
+    ],
+    "overview": "Despite his family's baffling generations-old ban on music, Miguel dreams of becoming an accomplished musician. Desperate to prove his talent, Miguel finds himself in the stunning and colorful Land of the Dead.",
+    "keywords": [
+      "day of the dead",
+      "music",
+      "family",
+      "mexico",
+      "animated",
+      "pixar"
+    ],
+    "cast": [
+      "Anthony Gonzalez",
+      "Gael Garcia Bernal",
+      "Benjamin Bratt",
+      "Alanna Ubach",
+      "Renee Victor"
+    ],
+    "director": "Lee Unkrich",
+    "poster_path": "/gGEsBPAijhVUFoiNpgZXqRVWJt2.jpg"
+  },
+  {
+    "id": 920,
+    "title": "Cars",
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Family",
+      "Adventure"
+    ],
+    "overview": "Lightning McQueen, a hotshot rookie race car driven to succeed, discovers that life is about the journey, not the finish line, when he finds himself unexpectedly detoured in the sleepy Route 66 town of Radiator Springs.",
+    "keywords": [
+      "car",
+      "racing",
+      "friendship",
+      "animated",
+      "pixar",
+      "small town"
+    ],
+    "cast": [
+      "Owen Wilson",
+      "Paul Newman",
+      "Bonnie Hunt",
+      "Larry the Cable Guy",
+      "Tony Shalhoub"
+    ],
+    "director": "John Lasseter",
+    "poster_path": "/abW5AzHDaIK1n9C36Vbmc3H7Dhi.jpg"
+  },
+  {
+    "id": 381288,
+    "title": "Split",
+    "genres": [
+      "Horror",
+      "Thriller"
+    ],
+    "overview": "Though Kevin has evidenced 23 personalities to his trusted psychiatrist, Dr. Fletcher, there remains one still submerged who is set to materialize and dominate all the others.",
+    "keywords": [
+      "kidnapping",
+      "multiple personality",
+      "basement",
+      "psychiatrist",
+      "identity",
+      "horror"
+    ],
+    "cast": [
+      "James McAvoy",
+      "Anya Taylor-Joy",
+      "Betty Buckley",
+      "Haley Lu Richardson",
+      "Jessica Sula"
+    ],
+    "director": "M. Night Shyamalan",
+    "poster_path": "/bqb97CtBZMjhjjMwfpzJiBYAcB8.jpg"
+  },
+  {
+    "id": 328111,
+    "title": "The Secret Life of Pets",
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Family",
+      "Adventure"
+    ],
+    "overview": "The quiet life of a terrier named Max is upended when his owner takes in Duke, a stray whom Max instantly dislikes.",
+    "keywords": [
+      "pets",
+      "dog",
+      "new york",
+      "animated",
+      "comedy",
+      "adventure"
+    ],
+    "cast": [
+      "Louis C.K.",
+      "Eric Stonestreet",
+      "Kevin Hart",
+      "Jenny Slate",
+      "Ellie Kemper"
+    ],
+    "director": "Chris Renaud",
+    "poster_path": "/WLQN5aiQG8wc9SeKwixW7pAR8K.jpg"
+  },
+  {
+    "id": 550,
+    "title": "The Prestige",
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Science Fiction"
+    ],
+    "overview": "A mysterious story of two magicians whose intense rivalry leads them on a life-long battle for supremacy, full of obsession, deceit and jealousy with dangerous consequences.",
+    "keywords": [
+      "magic",
+      "rivalry",
+      "obsession",
+      "twist",
+      "victorian era",
+      "sacrifice"
+    ],
+    "cast": [
+      "Hugh Jackman",
+      "Christian Bale",
+      "Michael Caine",
+      "Scarlett Johansson",
+      "Rebecca Hall"
+    ],
+    "director": "Christopher Nolan",
+    "poster_path": "/pB8BM7pdSp6B6Ih7QZ4DrQ3PmJK.jpg"
+  },
+  {
+    "id": 77,
+    "title": "Memento",
+    "genres": [
+      "Mystery",
+      "Thriller"
+    ],
+    "overview": "Leonard Shelby is tracking down the man who raped and murdered his wife. The difficulty of locating his wife's killer is compounded by the fact that he suffers from a rare, untreatable form of short-term memory loss.",
+    "keywords": [
+      "memory loss",
+      "revenge",
+      "nonlinear",
+      "tattoo",
+      "investigation",
+      "noir"
+    ],
+    "cast": [
+      "Guy Pearce",
+      "Carrie-Anne Moss",
+      "Joe Pantoliano",
+      "Mark Boone Junior",
+      "Russ Fega"
+    ],
+    "director": "Christopher Nolan",
+    "poster_path": "/yuNs09hvpHVU1cBTCAk9zxsL2oW.jpg"
+  },
+  {
+    "id": 49026,
+    "title": "The Dark Knight Rises",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "overview": "Following the death of District Attorney Harvey Dent, Batman assumes responsibility for Dent's crimes to protect the late combatant hero's reputation and is combatted by the combatant Bane.",
+    "keywords": [
+      "superhero",
+      "dc comics",
+      "gotham",
+      "terrorism",
+      "redemption",
+      "vigilante"
+    ],
+    "cast": [
+      "Christian Bale",
+      "Tom Hardy",
+      "Anne Hathaway",
+      "Gary Oldman",
+      "Joseph Gordon-Levitt"
+    ],
+    "director": "Christopher Nolan",
+    "poster_path": "/hr0L2aueqlP2BYUblTTjmtn0h4W.jpg"
+  },
+  {
+    "id": 244786,
+    "title": "Whiplash",
+    "genres": [
+      "Drama",
+      "Music"
+    ],
+    "overview": "Under the direction of a ruthless instructor, a talented young drummer begins to pursue perfection at any cost, even his humanity.",
+    "keywords": [
+      "jazz",
+      "drumming",
+      "perfection",
+      "abuse",
+      "ambition",
+      "music school"
+    ],
+    "cast": [
+      "Miles Teller",
+      "J.K. Simmons",
+      "Melissa Benoist",
+      "Paul Reiser",
+      "Austin Stowell"
+    ],
+    "director": "Damien Chazelle",
+    "poster_path": "/7fn624j5lj3xTme2SgiLCeuedmO.jpg"
+  },
+  {
+    "id": 152601,
+    "title": "Her",
+    "genres": [
+      "Romance",
+      "Science Fiction",
+      "Drama"
+    ],
+    "overview": "In the not so distant future, Theodore, a lonely writer purchases a newly developed artificial intelligence designed to meet his every need. He soon develops a relationship with Samantha, his AI.",
+    "keywords": [
+      "artificial intelligence",
+      "loneliness",
+      "love",
+      "future",
+      "technology",
+      "relationship"
+    ],
+    "cast": [
+      "Joaquin Phoenix",
+      "Scarlett Johansson",
+      "Amy Adams",
+      "Rooney Mara",
+      "Olivia Wilde"
+    ],
+    "director": "Spike Jonze",
+    "poster_path": "/eCOtqtfvABWEcqHqVbhOM1HTkxl.jpg"
+  },
+  {
+    "id": 399055,
+    "title": "The Shape of Water",
+    "genres": [
+      "Drama",
+      "Fantasy",
+      "Romance"
+    ],
+    "overview": "An other-worldly story, set against the backdrop of Cold War era America circa 1962, revolving around a mute janitor who works at a laboratory. She discovers a classified experiment.",
+    "keywords": [
+      "mute",
+      "creature",
+      "cold war",
+      "love",
+      "fantasy",
+      "laboratory"
+    ],
+    "cast": [
+      "Sally Hawkins",
+      "Michael Shannon",
+      "Richard Jenkins",
+      "Octavia Spencer",
+      "Doug Jones"
+    ],
+    "director": "Guillermo del Toro",
+    "poster_path": "/k4FwHlMhuRR5BISY2Gm2QZHlH5Q.jpg"
+  },
+  {
+    "id": 419430,
+    "title": "Get Out",
+    "genres": [
+      "Horror",
+      "Mystery",
+      "Thriller"
+    ],
+    "overview": "Chris and his girlfriend Rose go upstate to visit her parents for the weekend. At first, Chris reads the family's overly accommodating behavior as nervous attempts to deal with their daughter's interracial relationship, but as the weekend progresses, a series of increasingly disturbing discoveries lead him to a truth that he never could have imagined.",
+    "keywords": [
+      "racism",
+      "horror",
+      "hypnosis",
+      "suburban",
+      "social commentary",
+      "twist"
+    ],
+    "cast": [
+      "Daniel Kaluuya",
+      "Allison Williams",
+      "Bradley Whitford",
+      "Catherine Keener",
+      "Lil Rel Howery"
+    ],
+    "director": "Jordan Peele",
+    "poster_path": "/qbaWEEoq0nFvXdGAGBqkKVGJb08.jpg"
+  },
+  {
+    "id": 274870,
+    "title": "The Truman Show",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "overview": "Truman Burbank is the star of The Truman Show, a 24-hour-a-day reality TV show that broadcasts every aspect of his life without his knowledge. His entire life has been an unscripted TV show.",
+    "keywords": [
+      "reality tv",
+      "surveillance",
+      "freedom",
+      "media",
+      "deception",
+      "artificial world"
+    ],
+    "cast": [
+      "Jim Carrey",
+      "Ed Harris",
+      "Laura Linney",
+      "Noah Emmerich",
+      "Natascha McElhone"
+    ],
+    "director": "Peter Weir",
+    "poster_path": "/vuza0WM7LtqgZEB1vPqFKjErs8B.jpg"
+  },
+  {
+    "id": 497698,
+    "title": "Black Widow",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "overview": "Natasha Romanoff, also known as Black Widow, confronts the darker parts of her ledger when a dangerous conspiracy with ties to her past arises.",
+    "keywords": [
+      "superhero",
+      "marvel",
+      "spy",
+      "family",
+      "assassin",
+      "russia"
+    ],
+    "cast": [
+      "Scarlett Johansson",
+      "Florence Pugh",
+      "David Harbour",
+      "Rachel Weisz",
+      "William Hurt"
+    ],
+    "director": "Cate Shortland",
+    "poster_path": "/qGz5rffDyLnnAlwviHPgNgMbj06.jpg"
+  },
+  {
+    "id": 1930,
+    "title": "The Amazing Spider-Man",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "overview": "Peter Parker is an outcast high schooler abandoned by his parents as a boy, finding a clue that might help explain why his parents disappeared. His path puts him on a collision course with Dr. Curt Connors.",
+    "keywords": [
+      "superhero",
+      "spider-man",
+      "teenager",
+      "lizard",
+      "high school",
+      "origin story"
+    ],
+    "cast": [
+      "Andrew Garfield",
+      "Emma Stone",
+      "Rhys Ifans",
+      "Denis Leary",
+      "Martin Sheen"
+    ],
+    "director": "Marc Webb",
+    "poster_path": "/dVzdNaOhEni24vDJzGDJ1UfX7Pz.jpg"
+  },
+  {
+    "id": 557,
+    "title": "Spider-Man",
+    "genres": [
+      "Fantasy",
+      "Action"
+    ],
+    "overview": "After being bitten by a genetically altered spider at Oscorp, nerdy but endearing high school student Peter Parker is endowed with amazing powers to become the superhero known as Spider-Man.",
+    "keywords": [
+      "superhero",
+      "spider-man",
+      "green goblin",
+      "origin story",
+      "new york",
+      "responsibility"
+    ],
+    "cast": [
+      "Tobey Maguire",
+      "Willem Dafoe",
+      "Kirsten Dunst",
+      "James Franco",
+      "Cliff Robertson"
+    ],
+    "director": "Sam Raimi",
+    "poster_path": "/gh4cZbhZxyTbgxQPxD0dOI7Rqp.jpg"
+  },
+  {
+    "id": 1124,
+    "title": "The Departed",
+    "genres": [
+      "Drama",
+      "Thriller",
+      "Crime"
+    ],
+    "overview": "To take down South Boston's Irish Mafia, the police send in one of their own to infiltrate the underworld, not realizing the syndicate has done likewise.",
+    "keywords": [
+      "undercover",
+      "mob",
+      "boston",
+      "double agent",
+      "irish mafia",
+      "betrayal"
+    ],
+    "cast": [
+      "Leonardo DiCaprio",
+      "Matt Damon",
+      "Jack Nicholson",
+      "Mark Wahlberg",
+      "Martin Sheen"
+    ],
+    "director": "Martin Scorsese",
+    "poster_path": "/nT97ifDWJq8NOv7BeEWz7mFzfGj.jpg"
+  },
+  {
+    "id": 550,
+    "title": "The Social Network",
+    "genres": [
+      "Drama"
+    ],
+    "overview": "On a fall night in 2003, Harvard undergrad and computer programming genius Mark Zuckerberg sits down at his computer and begins working on a new idea. The idea would become Facebook.",
+    "keywords": [
+      "facebook",
+      "harvard",
+      "lawsuit",
+      "startup",
+      "betrayal",
+      "genius"
+    ],
+    "cast": [
+      "Jesse Eisenberg",
+      "Andrew Garfield",
+      "Justin Timberlake",
+      "Armie Hammer",
+      "Rooney Mara"
+    ],
+    "director": "David Fincher",
+    "poster_path": "/pB8BM7pdSp6B6Ih7QZ4DrQ3PmJK.jpg"
+  },
+  {
+    "id": 346,
+    "title": "Seven Samurai",
+    "genres": [
+      "Action",
+      "Drama"
+    ],
+    "overview": "A samurai answers a village's request for protection after he, along with six samurai, agrees to protect the villagers from a group of bandits who come to steal their crops after harvest.",
+    "keywords": [
+      "samurai",
+      "village",
+      "bandits",
+      "protection",
+      "honor",
+      "japan"
+    ],
+    "cast": [
+      "Toshiro Mifune",
+      "Takashi Shimura",
+      "Keiko Tsushima",
+      "Isao Kimura",
+      "Daisuke Kato"
+    ],
+    "director": "Akira Kurosawa",
+    "poster_path": "/iGSfNYIo2VYJbo9iwUAOy2gbyWt.jpg"
+  },
+  {
+    "id": 607,
+    "title": "Men in Black",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Science Fiction"
+    ],
+    "overview": "After a police chase with an otherworldly being, a New York City cop is recruited as an agent in a top-secret government group dedicated to monitoring combatant activity on Earth.",
+    "keywords": [
+      "alien",
+      "secret agent",
+      "comedy",
+      "new york",
+      "government",
+      "memory"
+    ],
+    "cast": [
+      "Will Smith",
+      "Tommy Lee Jones",
+      "Linda Fiorentino",
+      "Vincent D'Onofrio",
+      "Rip Torn"
+    ],
+    "director": "Barry Sonnenfeld",
+    "poster_path": "/uLOmOF5IzWoyrgIF5MfUnh5pa1X.jpg"
+  },
+  {
+    "id": 22,
+    "title": "Pirates of the Caribbean: The Curse of the Black Pearl",
+    "genres": [
+      "Adventure",
+      "Fantasy",
+      "Action"
+    ],
+    "overview": "Captain Jack Sparrow arrives at Port Royal in the Caribbean without a ship or crew. His timing is impeccable, as he arrives just as the governor's daughter is kidnapped by a crew of cursed pirates.",
+    "keywords": [
+      "pirate",
+      "curse",
+      "treasure",
+      "captain",
+      "caribbean",
+      "undead"
+    ],
+    "cast": [
+      "Johnny Depp",
+      "Geoffrey Rush",
+      "Orlando Bloom",
+      "Keira Knightley",
+      "Jack Davenport"
+    ],
+    "director": "Gore Verbinski",
+    "poster_path": "/z8onk7LV9Mmw6zKz4CkNPBuQL2Q.jpg"
+  },
+  {
+    "id": 98566,
+    "title": "Teenage Mutant Ninja Turtles",
+    "genres": [
+      "Science Fiction",
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "overview": "When a kingpin threatens New York City, a group of mutated turtle warriors must come out of the shadows to protect their home.",
+    "keywords": [
+      "ninja",
+      "turtle",
+      "mutant",
+      "new york",
+      "martial arts",
+      "brotherhood"
+    ],
+    "cast": [
+      "Megan Fox",
+      "Will Arnett",
+      "William Fichtner",
+      "Alan Ritchson",
+      "Noel Fisher"
+    ],
+    "director": "Jonathan Liebesman",
+    "poster_path": "/oDL2ryJ0sV2E5oVKFVLBJq4TWkn.jpg"
+  },
+  {
+    "id": 671,
+    "title": "Frozen",
+    "genres": [
+      "Animation",
+      "Family",
+      "Fantasy",
+      "Musical"
+    ],
+    "overview": "Young princess Anna of Arendelle dreams about finding true love at her sister Elsa's coronation. But everything changes when Elsa accidentally uses her power to turn things into ice.",
+    "keywords": [
+      "princess",
+      "ice",
+      "sister",
+      "magic",
+      "animated",
+      "musical"
+    ],
+    "cast": [
+      "Kristen Bell",
+      "Idina Menzel",
+      "Jonathan Groff",
+      "Josh Gad",
+      "Santino Fontana"
+    ],
+    "director": "Chris Buck",
+    "poster_path": "/wJprYsVwcYtqbRWlBjUyhPOVYcP.jpg"
+  },
+  {
+    "id": 10681,
+    "title": "WALL-E",
+    "genres": [
+      "Animation",
+      "Family",
+      "Science Fiction"
+    ],
+    "overview": "WALL-E is the last robot left on an Earth overrun with garbage. For 700 years, he has continued to try and clean up the mess, but has developed some rather interesting human-like qualities.",
+    "keywords": [
+      "robot",
+      "earth",
+      "love",
+      "space",
+      "garbage",
+      "pixar",
+      "environment"
+    ],
+    "cast": [
+      "Ben Burtt",
+      "Elissa Knight",
+      "Jeff Garlin",
+      "Fred Willard",
+      "John Ratzenberger"
+    ],
+    "director": "Andrew Stanton",
+    "poster_path": "/hbhFnRzzg6ZDmm8YAmxBnQpQIPh.jpg"
+  },
+  {
+    "id": 105,
+    "title": "Back to the Future",
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Science Fiction"
+    ],
+    "overview": "Eighties teenager Marty McFly is accidentally sent back in time to 1955, inadvertently disrupting his parents' first meeting and attracting his mother's romantic interest.",
+    "keywords": [
+      "time travel",
+      "delorean",
+      "1950s",
+      "teenager",
+      "scientist",
+      "paradox"
+    ],
+    "cast": [
+      "Michael J. Fox",
+      "Christopher Lloyd",
+      "Lea Thompson",
+      "Crispin Glover",
+      "Thomas F. Wilson"
+    ],
+    "director": "Robert Zemeckis",
+    "poster_path": "/7lyBcpYB0Qt8gYhXYaEhUNPNEh.jpg"
+  },
+  {
+    "id": 531428,
+    "title": "KGF: Chapter 2",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "overview": "Rocky, who has now taken over the gold mine and empire of KGF, must fight off various enemies and challenges to maintain his stronghold and protect his people.",
+    "keywords": [
+      "gold mine",
+      "gangster",
+      "power",
+      "empire",
+      "indian cinema",
+      "action"
+    ],
+    "cast": [
+      "Yash",
+      "Sanjay Dutt",
+      "Raveena Tandon",
+      "Srinidhi Shetty",
+      "Prakash Raj"
+    ],
+    "director": "Prashanth Neel",
+    "poster_path": "/yxYMaPBg9gZVfNKMIE1LCDPMYfX.jpg"
+  },
+  {
+    "id": 19404,
+    "title": "Dilwale Dulhania Le Jayenge",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "overview": "Raj and Simran meet on a trip to Europe and fall in love. But Simran's father wants her to marry his friend's son. Raj must win her father's approval before the wedding.",
+    "keywords": [
+      "love story",
+      "bollywood",
+      "europe",
+      "family",
+      "tradition",
+      "india"
+    ],
+    "cast": [
+      "Shah Rukh Khan",
+      "Kajol",
+      "Amrish Puri",
+      "Farida Jalal",
+      "Anupam Kher"
+    ],
+    "director": "Aditya Chopra",
+    "poster_path": "/2CAL2433ZeIihfX1Hb2139CX0pW.jpg"
+  },
+  {
+    "id": 20982,
+    "title": "3 Idiots",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "overview": "Two friends are searching for their long lost companion. They revisit their college days and recall the memories of their friend who inspired them to think differently.",
+    "keywords": [
+      "college",
+      "friendship",
+      "education",
+      "bollywood",
+      "comedy",
+      "engineering"
+    ],
+    "cast": [
+      "Aamir Khan",
+      "R. Madhavan",
+      "Sharman Joshi",
+      "Kareena Kapoor",
+      "Boman Irani"
+    ],
+    "director": "Rajkumar Hirani",
+    "poster_path": "/66A9MqXOyVFCssoloscMGFilteryL.jpg"
+  },
+  {
+    "id": 20453,
+    "title": "Dangal",
+    "genres": [
+      "Action",
+      "Drama"
+    ],
+    "overview": "Former wrestler Mahavir Singh Phogat trains his daughters Geeta and Babita to become India's first world-class female wrestlers.",
+    "keywords": [
+      "wrestling",
+      "father daughter",
+      "sports",
+      "india",
+      "determination",
+      "true story"
+    ],
+    "cast": [
+      "Aamir Khan",
+      "Fatima Sana Shaikh",
+      "Sanya Malhotra",
+      "Sakshi Tanwar",
+      "Aparshakti Khurana"
+    ],
+    "director": "Nitesh Tiwari",
+    "poster_path": "/fZkG4AfQkzHvmg7FHGGc1CBJSGj.jpg"
+  },
+  {
+    "id": 121986,
+    "title": "Bahubali: The Beginning",
+    "genres": [
+      "Action",
+      "Drama",
+      "Fantasy"
+    ],
+    "overview": "In ancient India, an adventurous and daring man discovers his royal heritage and must face a formidable enemy to reclaim his throne.",
+    "keywords": [
+      "warrior",
+      "kingdom",
+      "epic",
+      "indian cinema",
+      "battle",
+      "throne"
+    ],
+    "cast": [
+      "Prabhas",
+      "Rana Daggubati",
+      "Anushka Shetty",
+      "Tamannaah Bhatia",
+      "Ramya Krishnan"
+    ],
+    "director": "S. S. Rajamouli",
+    "poster_path": "/9BAjt8wCSBVHiMjbjcTHqBCJT5P.jpg"
+  },
+  {
+    "id": 614934,
+    "title": "RRR",
+    "genres": [
+      "Action",
+      "Drama"
+    ],
+    "overview": "A fictitious story about two Indian revolutionaries, Alluri Sitarama Raju and Komaram Bheem, who fought against the British Raj and Nizam of Hyderabad respectively.",
+    "keywords": [
+      "revolution",
+      "friendship",
+      "british raj",
+      "india",
+      "freedom fighters",
+      "epic"
+    ],
+    "cast": [
+      "N. T. Rama Rao Jr.",
+      "Ram Charan",
+      "Ajay Devgn",
+      "Alia Bhatt",
+      "Olivia Morris"
+    ],
+    "director": "S. S. Rajamouli",
+    "poster_path": "/nEuFeZYr3BI1vaKcNxBB4WnGqHi.jpg"
+  },
+  {
+    "id": 508943,
+    "title": "Luca",
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Family",
+      "Fantasy"
+    ],
+    "overview": "Luca and his best friend Alberto experience an unforgettable summer on the Italian Riviera. But all the fun is threatened by a deeply-held secret: they are sea monsters from another world just below the water's surface.",
+    "keywords": [
+      "sea monster",
+      "friendship",
+      "italy",
+      "summer",
+      "secret",
+      "pixar"
+    ],
+    "cast": [
+      "Jacob Tremblay",
+      "Jack Dylan Grazer",
+      "Emma Berman",
+      "Marco Barricelli",
+      "Maya Rudolph"
+    ],
+    "director": "Enrico Casarosa",
+    "poster_path": "/jTswp6KyDYKtvC52GbHagrZbGvD.jpg"
+  },
+  {
+    "id": 508439,
+    "title": "Onward",
+    "genres": [
+      "Animation",
+      "Family",
+      "Adventure",
+      "Comedy",
+      "Fantasy"
+    ],
+    "overview": "In a suburban fantasy world, two teenage elf brothers embark on an extraordinary quest to discover if there is still a little magic left out there.",
+    "keywords": [
+      "fantasy",
+      "brothers",
+      "quest",
+      "magic",
+      "pixar",
+      "animated"
+    ],
+    "cast": [
+      "Tom Holland",
+      "Chris Pratt",
+      "Julia Louis-Dreyfus",
+      "Octavia Spencer",
+      "Mel Rodriguez"
+    ],
+    "director": "Dan Scanlon",
+    "poster_path": "/f4aul3FyD3jv3v4bul1IrkWZvzq.jpg"
+  },
+  {
+    "id": 385128,
+    "title": "F9",
+    "genres": [
+      "Action",
+      "Thriller",
+      "Crime"
+    ],
+    "overview": "Dom and his crew come together to stop a world-shattering plot led by the most skilled assassin and high-performance driver they've ever encountered: Dom's forsaken brother.",
+    "keywords": [
+      "car",
+      "family",
+      "action",
+      "brother",
+      "spy",
+      "heist"
+    ],
+    "cast": [
+      "Vin Diesel",
+      "Michelle Rodriguez",
+      "Tyrese Gibson",
+      "Ludacris",
+      "John Cena"
+    ],
+    "director": "Justin Lin",
+    "poster_path": "/bOFaAXmWWXC3Rbv4u4uM9ZSzRXP.jpg"
+  },
+  {
+    "id": 338953,
+    "title": "Fantastic Beasts and Where to Find Them",
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "overview": "In 1926, Magizoologist Newt Scamander arrives at the Magical Congress of the United States of America with a magically expanded briefcase, which houses a number of dangerous creatures.",
+    "keywords": [
+      "magic",
+      "wizard",
+      "creatures",
+      "new york",
+      "1920s",
+      "wizarding world"
+    ],
+    "cast": [
+      "Eddie Redmayne",
+      "Katherine Waterston",
+      "Dan Fogler",
+      "Alison Sudol",
+      "Colin Farrell"
+    ],
+    "director": "David Yates",
+    "poster_path": "/fLsaFKExQt2hxMODnDDqBMZR7YK.jpg"
+  },
+  {
+    "id": 1895,
+    "title": "Star Wars: Episode III - Revenge of the Sith",
+    "genres": [
+      "Adventure",
+      "Action",
+      "Science Fiction"
+    ],
+    "overview": "The evil Sith Lord Darth Sidious enacts his final plan for unlimited power—and the Republic combatant combatant combatant hero combatant heroine Anakin Skywalker must choose between loyalty to the Jedi and the lure of the dark side.",
+    "keywords": [
+      "space",
+      "jedi",
+      "dark side",
+      "betrayal",
+      "lightsaber",
+      "chosen one"
+    ],
+    "cast": [
+      "Ewan McGregor",
+      "Natalie Portman",
+      "Hayden Christensen",
+      "Ian McDiarmid",
+      "Samuel L. Jackson"
+    ],
+    "director": "George Lucas",
+    "poster_path": "/xfSAoBEm9MNBjmlNcDYLvkanyDm.jpg"
+  },
+  {
+    "id": 101299,
+    "title": "The Hunger Games",
+    "genres": [
+      "Science Fiction",
+      "Adventure",
+      "Fantasy"
+    ],
+    "overview": "Every year in the ruins of what was once North America, the nation of Panem forces each of its twelve districts to send a teenage boy and girl to compete in the Hunger Games.",
+    "keywords": [
+      "dystopia",
+      "survival",
+      "games",
+      "rebellion",
+      "teenager",
+      "fighting"
+    ],
+    "cast": [
+      "Jennifer Lawrence",
+      "Josh Hutcherson",
+      "Liam Hemsworth",
+      "Woody Harrelson",
+      "Elizabeth Banks"
+    ],
+    "director": "Gary Ross",
+    "poster_path": "/yDbyVT9Os8a8JbRoFl7O5fYy6WR.jpg"
+  },
+  {
+    "id": 637920,
+    "title": "Vikram",
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "overview": "A special agent investigates a case involving a series of mysterious deaths, which leads him deep into a drug trafficking operation and a deadly confrontation.",
+    "keywords": [
+      "agent",
+      "drugs",
+      "action",
+      "indian cinema",
+      "crime",
+      "investigation"
+    ],
+    "cast": [
+      "Kamal Haasan",
+      "Vijay Sethupathi",
+      "Fahadh Faasil",
+      "Narain",
+      "Chemban Vinod Jose"
+    ],
+    "director": "Lokesh Kanagaraj",
+    "poster_path": "/bi21HaJINjnHZKgbklXOzP3Wnla.jpg"
+  },
+  {
+    "id": 324552,
+    "title": "John Wick: Chapter 2",
+    "genres": [
+      "Action",
+      "Thriller",
+      "Crime"
+    ],
+    "overview": "John Wick is forced back out of retirement by a former associate plotting to seize control of a shadowy international assassins' guild.",
+    "keywords": [
+      "hitman",
+      "assassin",
+      "sequel",
+      "underground",
+      "revenge",
+      "action"
+    ],
+    "cast": [
+      "Keanu Reeves",
+      "Riccardo Scamarcio",
+      "Ian McShane",
+      "Ruby Rose",
+      "Common"
+    ],
+    "director": "Chad Stahelski",
+    "poster_path": "/hXWBc0ioZP3cN4zCu6SN3YHXZJA.jpg"
+  },
+  {
+    "id": 505642,
+    "title": "Black Panther: Wakanda Forever",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Science Fiction",
+      "Drama"
+    ],
+    "overview": "Queen Ramonda, Shuri, M'Baku, Okoye and the Dora Milaje fight to protect the nation of Wakanda from intervening world powers in the wake of King T'Challa's death.",
+    "keywords": [
+      "superhero",
+      "marvel",
+      "wakanda",
+      "grief",
+      "namor",
+      "succession"
+    ],
+    "cast": [
+      "Letitia Wright",
+      "Lupita Nyong'o",
+      "Danai Gurira",
+      "Winston Duke",
+      "Angela Bassett"
+    ],
+    "director": "Ryan Coogler",
+    "poster_path": "/sv1xJUazXeYqAcy7TSmZL1T4pLg.jpg"
+  },
+  {
+    "id": 526896,
+    "title": "Morbius",
+    "genres": [
+      "Action",
+      "Science Fiction",
+      "Fantasy"
+    ],
+    "overview": "Dangerously ill with a rare blood disorder, Dr. Michael Morbius tries a desperate gamble. What at first appears to be a radical success soon reveals itself to be a remedy potentially worse than the disease.",
+    "keywords": [
+      "vampire",
+      "scientist",
+      "experiment",
+      "marvel",
+      "transformation",
+      "anti-hero"
+    ],
+    "cast": [
+      "Jared Leto",
+      "Matt Smith",
+      "Adria Arjona",
+      "Jared Harris",
+      "Tyrese Gibson"
+    ],
+    "director": "Daniel Espinosa",
+    "poster_path": "/6JjfSchsU6daXk2AKX8EEBjO3Fm.jpg"
+  },
+  {
+    "id": 760741,
+    "title": "Beast",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Thriller"
+    ],
+    "overview": "A recently widowed man and his two teenage daughters travel to a South African game reserve. However, the trip turns into a fight for survival when a rogue lion begins stalking them.",
+    "keywords": [
+      "lion",
+      "survival",
+      "africa",
+      "family",
+      "hunt",
+      "predator"
+    ],
+    "cast": [
+      "Idris Elba",
+      "Sharlto Copley",
+      "Leah Sava Jeffries",
+      "Iyana Halley",
+      "Daniel Hategan"
+    ],
+    "director": "Baltasar Kormakur",
+    "poster_path": "/xIGr7UHsKf0URWmyFiLLaKoudXB.jpg"
+  },
+  {
+    "id": 361743,
+    "title": "Uncharted",
+    "genres": [
+      "Action",
+      "Adventure"
+    ],
+    "overview": "A young street-smart Nathan Drake and his wisecracking partner Victor Sullivan embark on a dangerous pursuit of the greatest treasure ever found while also tracking clues that may lead to Nate's long-lost brother.",
+    "keywords": [
+      "treasure",
+      "adventure",
+      "pirate",
+      "treasure hunter",
+      "archaeology",
+      "partnership"
+    ],
+    "cast": [
+      "Tom Holland",
+      "Mark Wahlberg",
+      "Sophia Ali",
+      "Tati Gabrielle",
+      "Antonio Banderas"
+    ],
+    "director": "Ruben Fleischer",
+    "poster_path": "/62HCnUTziyWQb2QEnO3geK2B0dC.jpg"
+  },
+  {
+    "id": 438148,
+    "title": "Minions: The Rise of Gru",
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Family"
+    ],
+    "overview": "A fanboy of a supervillain supergroup known as the Vicious 6, Gru hatches a plan to become evil enough to join them, with the backup of his loyal Minions.",
+    "keywords": [
+      "minions",
+      "villain",
+      "animated",
+      "comedy",
+      "1970s",
+      "heist"
+    ],
+    "cast": [
+      "Steve Carell",
+      "Pierre Coffin",
+      "Alan Arkin",
+      "Taraji P. Henson",
+      "Michelle Yeoh"
+    ],
+    "director": "Kyle Balda",
+    "poster_path": "/wKiOkZTN9lUUUNZLmtnwXoG3Qnw.jpg"
+  },
+  {
+    "id": 985939,
+    "title": "The Godfather Part III",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "overview": "In the midst of trying to legitimize his business dealings in 1979 New York and Italy, aging mafia don Michael Corleone seeks to vow for his sins while taking a young protege under his wing.",
+    "keywords": [
+      "mafia",
+      "redemption",
+      "vatican",
+      "crime family",
+      "aging",
+      "legacy"
+    ],
+    "cast": [
+      "Al Pacino",
+      "Diane Keaton",
+      "Andy Garcia",
+      "Talia Shire",
+      "Eli Wallach"
+    ],
+    "director": "Francis Ford Coppola",
+    "poster_path": "/lT1pnSwpPcAmHX96lH7TNCDOBq8.jpg"
+  },
+  {
+    "id": 475303,
+    "title": "Sonic the Hedgehog",
+    "genres": [
+      "Action",
+      "Science Fiction",
+      "Comedy",
+      "Family"
+    ],
+    "overview": "Powered with incredible speed, Sonic embraces his new home on Earth until he accidentally knocks out the power grid, sparking the attention of super-uncool combatant genius Dr. Robotnik.",
+    "keywords": [
+      "video game",
+      "hedgehog",
+      "speed",
+      "comedy",
+      "alien",
+      "friendship"
+    ],
+    "cast": [
+      "Jim Carrey",
+      "Ben Schwartz",
+      "James Marsden",
+      "Tika Sumpter",
+      "Adam Pally"
+    ],
+    "director": "Jeff Fowler",
+    "poster_path": "/aQvJ5WPzZgYVDrxLX4R6cLJCEaQ.jpg"
+  }
+]

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="AI-powered movie recommendation system using content-based filtering and cosine similarity. Find your next favorite movie!">
+    <title>CineAI — Smart Movie Recommendations</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+    <!-- Animated Background -->
+    <div class="bg-animation">
+        <div class="bg-orb bg-orb-1"></div>
+        <div class="bg-orb bg-orb-2"></div>
+        <div class="bg-orb bg-orb-3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-brand">
+            <span class="nav-icon">🎬</span>
+            <span class="nav-title">CineAI</span>
+        </div>
+        <div class="nav-badge">
+            <span class="badge-dot"></span>
+            AI Powered
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <main>
+        <section class="hero" id="hero-section">
+            <div class="hero-content">
+                <div class="hero-tag">
+                    Content-Based Filtering + Cosine Similarity
+                </div>
+                <h1 class="hero-title">
+                    Discover Your Next
+                    <span class="gradient-text">Favorite Movie</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Powered by AI, our recommendation engine analyzes genres, plot, cast & director
+                    to find movies you'll love.
+                </p>
+
+                <!-- Search Box -->
+                <div class="search-container" id="search-container">
+                    <div class="search-box">
+                        <div class="search-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="11" cy="11" r="8"></circle>
+                                <path d="m21 21-4.3-4.3"></path>
+                            </svg>
+                        </div>
+                        <input type="text" id="movie-search" class="search-input"
+                            placeholder="Search for a movie... (e.g., Inception, The Dark Knight)" autocomplete="off">
+                        <button id="recommend-btn" class="search-btn" onclick="getRecommendations()">
+                            <span class="btn-text">Recommend</span>
+                            <span class="btn-icon">→</span>
+                        </button>
+                    </div>
+
+                    <!-- Autocomplete Dropdown -->
+                    <div class="autocomplete-dropdown" id="autocomplete-dropdown">
+                        <!-- Items populated by JS -->
+                    </div>
+                </div>
+
+                <!-- Quick Pick Tags -->
+                <div class="quick-picks">
+                    <span class="quick-label">Try:</span>
+                    <button class="quick-tag" onclick="quickSearch('Inception')">Inception</button>
+                    <button class="quick-tag" onclick="quickSearch('The Dark Knight')">The Dark Knight</button>
+                    <button class="quick-tag" onclick="quickSearch('Interstellar')">Interstellar</button>
+                    <button class="quick-tag" onclick="quickSearch('Avengers: Endgame')">Avengers: Endgame</button>
+                    <button class="quick-tag" onclick="quickSearch('Spirited Away')">Spirited Away</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Selected Movie Section -->
+        <section class="selected-movie-section hide" id="selected-movie-section">
+            <div class="section-container">
+                <h2 class="section-label">You Selected</h2>
+                <div class="selected-movie-card" id="selected-movie-card">
+                    <!-- Populated by JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Recommendations Section -->
+        <section class="recommendations-section hide" id="recommendations-section">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        <span class="section-icon">🤖</span>
+                        AI Recommendations
+                    </h2>
+                    <p class="section-desc">Based on content similarity analysis</p>
+                </div>
+                <div class="movie-grid" id="movie-grid">
+                    <!-- Populated by JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- How It Works Section -->
+        <section class="how-it-works" id="how-it-works">
+            <div class="section-container">
+                <h2 class="section-title center">
+                    <span class="section-icon">⚙️</span>
+                    How It Works
+                </h2>
+                <div class="steps-grid">
+                    <div class="step-card" style="--delay: 0;">
+                        <div class="step-number">01</div>
+                        <div class="step-icon">📊</div>
+                        <h3>Feature Engineering</h3>
+                        <p>We combine genres, keywords, plot synopsis, cast & director into feature vectors for each
+                            movie.</p>
+                    </div>
+                    <div class="step-card" style="--delay: 1;">
+                        <div class="step-number">02</div>
+                        <div class="step-icon">🔢</div>
+                        <h3>Vectorization</h3>
+                        <p>CountVectorizer converts text features into numerical vectors using Bag of Words
+                            representation.</p>
+                    </div>
+                    <div class="step-card" style="--delay: 2;">
+                        <div class="step-number">03</div>
+                        <div class="step-icon">📐</div>
+                        <h3>Cosine Similarity</h3>
+                        <p>We compute the cosine angle between movie vectors — smaller angles mean more similar movies.
+                        </p>
+                    </div>
+                    <div class="step-card" style="--delay: 3;">
+                        <div class="step-number">04</div>
+                        <div class="step-icon">🎯</div>
+                        <h3>Top-N Selection</h3>
+                        <p>The movies with the highest similarity scores are returned as personalized recommendations.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Loading Overlay -->
+    <div class="loading-overlay hide" id="loading-overlay">
+        <div class="loading-spinner">
+            <div class="spinner-ring"></div>
+            <p class="loading-text">AI is analyzing movies...</p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>Built using Python, Flask & Scikit-learn</p>
+            <p class="footer-sub">AI Based Movie Recommendation System</p>
+        </div>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+
+</html>
